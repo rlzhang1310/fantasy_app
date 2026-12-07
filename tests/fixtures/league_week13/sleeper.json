@@ -1,0 +1,1238 @@
+{
+ "note": "Generate sleeper.json: a reproducible Thursday-through-Monday matchup fixture.\n\nThe league is synthetic (anonymous users/teams) but every response has the exact\nshape of the public Sleeper API (recorded from api.sleeper.app on 2026-12-05),\nand the starters are real players from the recorded Kalshi fixture\ntests/fixtures/week13_2026, so their pregame forecasts are real.\n\nStages (``matchups[\"13\"][stage]`` with ``clocks[stage]``):\n  thu_pre      before Thursday kickoff: everyone upcoming\n  thu_final    Thursday game final: Stafford 15.2, Kyren Williams 22.0 (projected ~14)\n  sun_live     Sunday 1 pm games in progress: live points shown, not added to forecasts\n  mon_pending  all games over; Hunter Henry's official score missing (awaiting score)\n  mon_final    every score in; opponent has a +1.5 commissioner adjustment (custom_points)\n  correction   stat correction: Kyren Williams 22.0 -> 23.5\nWeek 12 is a completed week; ``rosters_after_trade`` / ``week12_rewritten`` simulate a\nlater trade (and a provider that would rewrite history) to prove week 12 stays put.\n\nRun:  python tests/fixtures/league_week13/build.py\n",
+ "clocks": {
+  "thu_pre": "2026-12-03T23:00:00+00:00",
+  "thu_final": "2026-12-04T22:40:00+00:00",
+  "sun_live": "2026-12-06T19:30:00+00:00",
+  "mon_pending": "2026-12-08T08:00:00+00:00",
+  "mon_final": "2026-12-08T09:00:00+00:00",
+  "correction": "2026-12-09T15:00:00+00:00"
+ },
+ "state": {
+  "week": 13,
+  "leg": 13,
+  "season": "2026",
+  "season_type": "regular",
+  "display_week": 13
+ },
+ "user": {
+  "user_id": "900000000000000001",
+  "username": "fixture_me",
+  "display_name": "fixture_me"
+ },
+ "user_leagues": [
+  {
+   "league_id": "900000000000000100",
+   "name": "Fixture League",
+   "season": "2026",
+   "total_rosters": 3,
+   "status": "in_season"
+  }
+ ],
+ "league": {
+  "league_id": "900000000000000100",
+  "name": "Fixture League",
+  "season": "2026",
+  "sport": "nfl",
+  "status": "in_season",
+  "total_rosters": 3,
+  "roster_positions": [
+   "QB",
+   "RB",
+   "RB",
+   "WR",
+   "WR",
+   "TE",
+   "FLEX",
+   "K",
+   "DEF",
+   "BN",
+   "BN",
+   "BN"
+  ],
+  "scoring_settings": {
+   "blk_kick": 2.0,
+   "bonus_rec_te": 0.5,
+   "def_st_ff": 1.0,
+   "def_st_fum_rec": 1.0,
+   "def_st_td": 6.0,
+   "def_td": 6.0,
+   "ff": 1.0,
+   "fgm_0_19": 3.0,
+   "fgm_20_29": 3.0,
+   "fgm_30_39": 3.0,
+   "fgm_40_49": 4.0,
+   "fgm_50_59": 5.0,
+   "fgm_60p": 6.0,
+   "fgmiss": -1.0,
+   "fum": 0.0,
+   "fum_lost": -2.0,
+   "fum_rec": 2.0,
+   "fum_rec_td": 6.0,
+   "int": 2.0,
+   "pass_2pt": 2.0,
+   "pass_int": -1.0,
+   "pass_td": 4.0,
+   "pass_yd": 0.04,
+   "pts_allow_0": 10.0,
+   "pts_allow_1_6": 7.0,
+   "pts_allow_7_13": 4.0,
+   "pts_allow_14_20": 1.0,
+   "pts_allow_21_27": 0.0,
+   "pts_allow_28_34": -1.0,
+   "pts_allow_35p": -4.0,
+   "rec": 1.0,
+   "rec_2pt": 2.0,
+   "rec_td": 6.0,
+   "rec_yd": 0.1,
+   "rush_2pt": 2.0,
+   "rush_td": 6.0,
+   "rush_yd": 0.1,
+   "sack": 1.0,
+   "safe": 2.0,
+   "st_ff": 1.0,
+   "st_fum_rec": 1.0,
+   "st_td": 6.0,
+   "xpm": 1.0,
+   "xpmiss": -1.0
+  },
+  "settings": {
+   "start_week": 12,
+   "type": 0,
+   "playoff_week_start": 15
+  }
+ },
+ "users": [
+  {
+   "user_id": "900000000000000001",
+   "display_name": "fixture_me",
+   "metadata": {
+    "team_name": "Thursday Heroes"
+   }
+  },
+  {
+   "user_id": "900000000000000002",
+   "display_name": "fixture_rival",
+   "metadata": {
+    "team_name": "Sunday Scaries"
+   }
+  },
+  {
+   "user_id": "900000000000000003",
+   "display_name": "fixture_other",
+   "metadata": {}
+  }
+ ],
+ "rosters": [
+  {
+   "roster_id": 1,
+   "owner_id": "900000000000000001",
+   "co_owners": null,
+   "players": [
+    "f01",
+    "f02",
+    "f03",
+    "f04",
+    "f05",
+    "f06",
+    "f07",
+    "f08",
+    "DEN",
+    "f09",
+    "f10"
+   ],
+   "starters": [
+    "f01",
+    "f02",
+    "f03",
+    "f04",
+    "f05",
+    "f06",
+    "f07",
+    "f08",
+    "DEN"
+   ],
+   "reserve": null
+  },
+  {
+   "roster_id": 2,
+   "owner_id": "900000000000000002",
+   "co_owners": null,
+   "players": [
+    "f21",
+    "f22",
+    "f23",
+    "f24",
+    "f25",
+    "f26",
+    "f27",
+    "f28",
+    "PIT",
+    "f29"
+   ],
+   "starters": [
+    "f21",
+    "f22",
+    "f23",
+    "f24",
+    "f25",
+    "f26",
+    "f27",
+    "f28",
+    "PIT"
+   ],
+   "reserve": null
+  },
+  {
+   "roster_id": 3,
+   "owner_id": "900000000000000003",
+   "co_owners": null,
+   "players": [],
+   "starters": [],
+   "reserve": null
+  }
+ ],
+ "rosters_after_trade": [
+  {
+   "roster_id": 1,
+   "owner_id": "900000000000000001",
+   "co_owners": null,
+   "players": [
+    "f01",
+    "f02",
+    "f03",
+    "f04",
+    "f05",
+    "f06",
+    "f07",
+    "f08",
+    "DEN",
+    "f09",
+    "f29"
+   ],
+   "starters": [
+    "f01",
+    "f02",
+    "f03",
+    "f04",
+    "f05",
+    "f06",
+    "f07",
+    "f08",
+    "DEN"
+   ],
+   "reserve": null
+  },
+  {
+   "roster_id": 2,
+   "owner_id": "900000000000000002",
+   "co_owners": null,
+   "players": [
+    "f21",
+    "f22",
+    "f23",
+    "f24",
+    "f25",
+    "f26",
+    "f27",
+    "f28",
+    "PIT",
+    "f10"
+   ],
+   "starters": [
+    "f21",
+    "f22",
+    "f23",
+    "f24",
+    "f25",
+    "f26",
+    "f27",
+    "f28",
+    "PIT"
+   ],
+   "reserve": null
+  },
+  {
+   "roster_id": 3,
+   "owner_id": "900000000000000003",
+   "co_owners": null,
+   "players": [],
+   "starters": [],
+   "reserve": null
+  }
+ ],
+ "players": {
+  "f01": {
+   "full_name": "Matthew Stafford",
+   "position": "QB",
+   "team": "LAR"
+  },
+  "f02": {
+   "full_name": "Kyren Williams",
+   "position": "RB",
+   "team": "LAR"
+  },
+  "f03": {
+   "full_name": "Jahmyr Gibbs",
+   "position": "RB",
+   "team": "DET"
+  },
+  "f04": {
+   "full_name": "Drake London",
+   "position": "WR",
+   "team": "ATL"
+  },
+  "f05": {
+   "full_name": "Chris Olave",
+   "position": "WR",
+   "team": "NO"
+  },
+  "f06": {
+   "full_name": "Hunter Henry",
+   "position": "TE",
+   "team": "NE"
+  },
+  "f07": {
+   "full_name": "Christian McCaffrey",
+   "position": "RB",
+   "team": "SF"
+  },
+  "f08": {
+   "full_name": "Jake Bates",
+   "position": "K",
+   "team": "DET"
+  },
+  "DEN": {
+   "full_name": null,
+   "position": "DEF",
+   "team": "DEN"
+  },
+  "f09": {
+   "full_name": "Bucky Irving",
+   "position": "RB",
+   "team": "TB"
+  },
+  "f10": {
+   "full_name": "Davante Adams",
+   "position": "WR",
+   "team": "LAR"
+  },
+  "f21": {
+   "full_name": "Josh Allen",
+   "position": "QB",
+   "team": "BUF"
+  },
+  "f22": {
+   "full_name": "Bijan Robinson",
+   "position": "RB",
+   "team": "ATL"
+  },
+  "f23": {
+   "full_name": "James Cook",
+   "position": "RB",
+   "team": "BUF"
+  },
+  "f24": {
+   "full_name": "Courtland Sutton",
+   "position": "WR",
+   "team": "DEN"
+  },
+  "f25": {
+   "full_name": "Emeka Egbuka",
+   "position": "WR",
+   "team": "TB"
+  },
+  "f26": {
+   "full_name": "Travis Kelce",
+   "position": "TE",
+   "team": "KC"
+  },
+  "f27": {
+   "full_name": "Saquon Barkley",
+   "position": "RB",
+   "team": "PHI"
+  },
+  "f28": {
+   "full_name": "Tyler Bass",
+   "position": "K",
+   "team": "BUF"
+  },
+  "PIT": {
+   "full_name": null,
+   "position": "DEF",
+   "team": "PIT"
+  },
+  "f29": {
+   "full_name": "Puka Nacua",
+   "position": "WR",
+   "team": "LAR"
+  }
+ },
+ "matchups": {
+  "12": [
+   {
+    "roster_id": 1,
+    "matchup_id": 1,
+    "starters": [
+     "f01",
+     "f02",
+     "f03",
+     "f04",
+     "f10",
+     "f06",
+     "f07",
+     "f08",
+     "DEN"
+    ],
+    "starters_points": [
+     18.1,
+     12.4,
+     20.0,
+     9.5,
+     4.4,
+     6.0,
+     15.0,
+     7.0,
+     5.0
+    ],
+    "players": [
+     "f01",
+     "f02",
+     "f03",
+     "f04",
+     "f10",
+     "f06",
+     "f07",
+     "f08",
+     "DEN",
+     "f09",
+     "f05"
+    ],
+    "players_points": {
+     "f01": 18.1,
+     "f02": 12.4,
+     "f03": 20.0,
+     "f04": 9.5,
+     "f10": 4.4,
+     "f06": 6.0,
+     "f07": 15.0,
+     "f08": 7.0,
+     "DEN": 5.0,
+     "f09": 25.0,
+     "f05": 11.0
+    },
+    "points": 97.4,
+    "custom_points": null
+   },
+   {
+    "roster_id": 2,
+    "matchup_id": 1,
+    "starters": [
+     "f21",
+     "f22",
+     "f23",
+     "f24",
+     "f25",
+     "f26",
+     "f27",
+     "f28",
+     "PIT"
+    ],
+    "starters_points": [
+     22.0,
+     18.0,
+     11.0,
+     10.0,
+     8.0,
+     9.0,
+     14.0,
+     6.0,
+     3.0
+    ],
+    "players": [
+     "f21",
+     "f22",
+     "f23",
+     "f24",
+     "f25",
+     "f26",
+     "f27",
+     "f28",
+     "PIT",
+     "f29"
+    ],
+    "players_points": {
+     "f21": 22.0,
+     "f22": 18.0,
+     "f23": 11.0,
+     "f24": 10.0,
+     "f25": 8.0,
+     "f26": 9.0,
+     "f27": 14.0,
+     "f28": 6.0,
+     "PIT": 3.0,
+     "f29": 2.0
+    },
+    "points": 101.0,
+    "custom_points": null
+   }
+  ],
+  "12_rewritten": [
+   {
+    "roster_id": 1,
+    "matchup_id": 1,
+    "starters": [
+     "f01",
+     "f02",
+     "f03",
+     "f04",
+     "f05",
+     "f06",
+     "f07",
+     "f08",
+     "DEN"
+    ],
+    "starters_points": [
+     18.1,
+     12.4,
+     20.0,
+     9.5,
+     4.4,
+     6.0,
+     15.0,
+     7.0,
+     5.0
+    ],
+    "players": [
+     "f01",
+     "f02",
+     "f03",
+     "f04",
+     "f10",
+     "f06",
+     "f07",
+     "f08",
+     "DEN",
+     "f09",
+     "f05"
+    ],
+    "players_points": {
+     "f01": 18.1,
+     "f02": 12.4,
+     "f03": 20.0,
+     "f04": 9.5,
+     "f10": 4.4,
+     "f06": 6.0,
+     "f07": 15.0,
+     "f08": 7.0,
+     "DEN": 5.0,
+     "f09": 25.0,
+     "f05": 11.0
+    },
+    "points": 97.4,
+    "custom_points": null
+   },
+   {
+    "roster_id": 2,
+    "matchup_id": 1,
+    "starters": [
+     "f21",
+     "f22",
+     "f23",
+     "f24",
+     "f25",
+     "f26",
+     "f27",
+     "f28",
+     "PIT"
+    ],
+    "starters_points": [
+     22.0,
+     18.0,
+     11.0,
+     10.0,
+     8.0,
+     9.0,
+     14.0,
+     6.0,
+     3.0
+    ],
+    "players": [
+     "f21",
+     "f22",
+     "f23",
+     "f24",
+     "f25",
+     "f26",
+     "f27",
+     "f28",
+     "PIT",
+     "f29"
+    ],
+    "players_points": {
+     "f21": 22.0,
+     "f22": 18.0,
+     "f23": 11.0,
+     "f24": 10.0,
+     "f25": 8.0,
+     "f26": 9.0,
+     "f27": 14.0,
+     "f28": 6.0,
+     "PIT": 3.0,
+     "f29": 2.0
+    },
+    "points": 101.0,
+    "custom_points": null
+   }
+  ],
+  "13": {
+   "thu_pre": [
+    {
+     "roster_id": 1,
+     "matchup_id": 1,
+     "starters": [
+      "f01",
+      "f02",
+      "f03",
+      "f04",
+      "f05",
+      "f06",
+      "f07",
+      "f08",
+      "DEN"
+     ],
+     "starters_points": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "players": [
+      "f01",
+      "f02",
+      "f03",
+      "f04",
+      "f05",
+      "f06",
+      "f07",
+      "f08",
+      "DEN",
+      "f09",
+      "f10"
+     ],
+     "players_points": {
+      "f01": 0.0,
+      "f02": 0.0,
+      "f03": 0.0,
+      "f04": 0.0,
+      "f05": 0.0,
+      "f06": 0.0,
+      "f07": 0.0,
+      "f08": 0.0,
+      "DEN": 0.0,
+      "f09": 0.0,
+      "f10": 0.0
+     },
+     "points": 0.0,
+     "custom_points": null
+    },
+    {
+     "roster_id": 2,
+     "matchup_id": 1,
+     "starters": [
+      "f21",
+      "f22",
+      "f23",
+      "f24",
+      "f25",
+      "f26",
+      "f27",
+      "f28",
+      "PIT"
+     ],
+     "starters_points": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "players": [
+      "f21",
+      "f22",
+      "f23",
+      "f24",
+      "f25",
+      "f26",
+      "f27",
+      "f28",
+      "PIT",
+      "f29"
+     ],
+     "players_points": {
+      "f21": 0.0,
+      "f22": 0.0,
+      "f23": 0.0,
+      "f24": 0.0,
+      "f25": 0.0,
+      "f26": 0.0,
+      "f27": 0.0,
+      "f28": 0.0,
+      "PIT": 0.0,
+      "f29": 0.0
+     },
+     "points": 0.0,
+     "custom_points": null
+    }
+   ],
+   "thu_final": [
+    {
+     "roster_id": 1,
+     "matchup_id": 1,
+     "starters": [
+      "f01",
+      "f02",
+      "f03",
+      "f04",
+      "f05",
+      "f06",
+      "f07",
+      "f08",
+      "DEN"
+     ],
+     "starters_points": [
+      15.2,
+      22.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "players": [
+      "f01",
+      "f02",
+      "f03",
+      "f04",
+      "f05",
+      "f06",
+      "f07",
+      "f08",
+      "DEN",
+      "f09",
+      "f10"
+     ],
+     "players_points": {
+      "f01": 15.2,
+      "f02": 22.0,
+      "f03": 0.0,
+      "f04": 0.0,
+      "f05": 0.0,
+      "f06": 0.0,
+      "f07": 0.0,
+      "f08": 0.0,
+      "DEN": 0.0,
+      "f09": 0.0,
+      "f10": 6.1
+     },
+     "points": 37.2,
+     "custom_points": null
+    },
+    {
+     "roster_id": 2,
+     "matchup_id": 1,
+     "starters": [
+      "f21",
+      "f22",
+      "f23",
+      "f24",
+      "f25",
+      "f26",
+      "f27",
+      "f28",
+      "PIT"
+     ],
+     "starters_points": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      7.5,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "players": [
+      "f21",
+      "f22",
+      "f23",
+      "f24",
+      "f25",
+      "f26",
+      "f27",
+      "f28",
+      "PIT",
+      "f29"
+     ],
+     "players_points": {
+      "f21": 0.0,
+      "f22": 0.0,
+      "f23": 0.0,
+      "f24": 0.0,
+      "f25": 0.0,
+      "f26": 7.5,
+      "f27": 0.0,
+      "f28": 0.0,
+      "PIT": 0.0,
+      "f29": 11.4
+     },
+     "points": 7.5,
+     "custom_points": null
+    }
+   ],
+   "sun_live": [
+    {
+     "roster_id": 1,
+     "matchup_id": 1,
+     "starters": [
+      "f01",
+      "f02",
+      "f03",
+      "f04",
+      "f05",
+      "f06",
+      "f07",
+      "f08",
+      "DEN"
+     ],
+     "starters_points": [
+      15.2,
+      22.0,
+      9.4,
+      4.2,
+      0.0,
+      0.0,
+      7.7,
+      3.0,
+      0.0
+     ],
+     "players": [
+      "f01",
+      "f02",
+      "f03",
+      "f04",
+      "f05",
+      "f06",
+      "f07",
+      "f08",
+      "DEN",
+      "f09",
+      "f10"
+     ],
+     "players_points": {
+      "f01": 15.2,
+      "f02": 22.0,
+      "f03": 9.4,
+      "f04": 4.2,
+      "f05": 0.0,
+      "f06": 0.0,
+      "f07": 7.7,
+      "f08": 3.0,
+      "DEN": 0.0,
+      "f09": 31.5,
+      "f10": 6.1
+     },
+     "points": 61.5,
+     "custom_points": null
+    },
+    {
+     "roster_id": 2,
+     "matchup_id": 1,
+     "starters": [
+      "f21",
+      "f22",
+      "f23",
+      "f24",
+      "f25",
+      "f26",
+      "f27",
+      "f28",
+      "PIT"
+     ],
+     "starters_points": [
+      0.0,
+      12.3,
+      0.0,
+      0.0,
+      6.0,
+      7.5,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "players": [
+      "f21",
+      "f22",
+      "f23",
+      "f24",
+      "f25",
+      "f26",
+      "f27",
+      "f28",
+      "PIT",
+      "f29"
+     ],
+     "players_points": {
+      "f21": 0.0,
+      "f22": 12.3,
+      "f23": 0.0,
+      "f24": 0.0,
+      "f25": 6.0,
+      "f26": 7.5,
+      "f27": 0.0,
+      "f28": 0.0,
+      "PIT": 0.0,
+      "f29": 11.4
+     },
+     "points": 25.8,
+     "custom_points": null
+    }
+   ],
+   "mon_pending": [
+    {
+     "roster_id": 1,
+     "matchup_id": 1,
+     "starters": [
+      "f01",
+      "f02",
+      "f03",
+      "f04",
+      "f05",
+      "f06",
+      "f07",
+      "f08",
+      "DEN"
+     ],
+     "starters_points": [
+      15.2,
+      22.0,
+      24.6,
+      13.9,
+      0.0,
+      0.0,
+      18.3,
+      9.0,
+      -3.0
+     ],
+     "players": [
+      "f01",
+      "f02",
+      "f03",
+      "f04",
+      "f05",
+      "f06",
+      "f07",
+      "f08",
+      "DEN",
+      "f09",
+      "f10"
+     ],
+     "players_points": {
+      "f01": 15.2,
+      "f02": 22.0,
+      "f03": 24.6,
+      "f04": 13.9,
+      "f05": 0.0,
+      "f07": 18.3,
+      "f08": 9.0,
+      "DEN": -3.0,
+      "f09": 31.5,
+      "f10": 6.1
+     },
+     "points": 100.0,
+     "custom_points": null
+    },
+    {
+     "roster_id": 2,
+     "matchup_id": 1,
+     "starters": [
+      "f21",
+      "f22",
+      "f23",
+      "f24",
+      "f25",
+      "f26",
+      "f27",
+      "f28",
+      "PIT"
+     ],
+     "starters_points": [
+      27.44,
+      21.1,
+      15.6,
+      9.8,
+      11.2,
+      7.5,
+      16.9,
+      8.0,
+      6.0
+     ],
+     "players": [
+      "f21",
+      "f22",
+      "f23",
+      "f24",
+      "f25",
+      "f26",
+      "f27",
+      "f28",
+      "PIT",
+      "f29"
+     ],
+     "players_points": {
+      "f21": 27.44,
+      "f22": 21.1,
+      "f23": 15.6,
+      "f24": 9.8,
+      "f25": 11.2,
+      "f26": 7.5,
+      "f27": 16.9,
+      "f28": 8.0,
+      "PIT": 6.0,
+      "f29": 11.4
+     },
+     "points": 123.54,
+     "custom_points": 125.04
+    }
+   ],
+   "mon_final": [
+    {
+     "roster_id": 1,
+     "matchup_id": 1,
+     "starters": [
+      "f01",
+      "f02",
+      "f03",
+      "f04",
+      "f05",
+      "f06",
+      "f07",
+      "f08",
+      "DEN"
+     ],
+     "starters_points": [
+      15.2,
+      22.0,
+      24.6,
+      13.9,
+      0.0,
+      8.4,
+      18.3,
+      9.0,
+      -3.0
+     ],
+     "players": [
+      "f01",
+      "f02",
+      "f03",
+      "f04",
+      "f05",
+      "f06",
+      "f07",
+      "f08",
+      "DEN",
+      "f09",
+      "f10"
+     ],
+     "players_points": {
+      "f01": 15.2,
+      "f02": 22.0,
+      "f03": 24.6,
+      "f04": 13.9,
+      "f05": 0.0,
+      "f06": 8.4,
+      "f07": 18.3,
+      "f08": 9.0,
+      "DEN": -3.0,
+      "f09": 31.5,
+      "f10": 6.1
+     },
+     "points": 108.4,
+     "custom_points": null
+    },
+    {
+     "roster_id": 2,
+     "matchup_id": 1,
+     "starters": [
+      "f21",
+      "f22",
+      "f23",
+      "f24",
+      "f25",
+      "f26",
+      "f27",
+      "f28",
+      "PIT"
+     ],
+     "starters_points": [
+      27.44,
+      21.1,
+      15.6,
+      9.8,
+      11.2,
+      7.5,
+      16.9,
+      8.0,
+      6.0
+     ],
+     "players": [
+      "f21",
+      "f22",
+      "f23",
+      "f24",
+      "f25",
+      "f26",
+      "f27",
+      "f28",
+      "PIT",
+      "f29"
+     ],
+     "players_points": {
+      "f21": 27.44,
+      "f22": 21.1,
+      "f23": 15.6,
+      "f24": 9.8,
+      "f25": 11.2,
+      "f26": 7.5,
+      "f27": 16.9,
+      "f28": 8.0,
+      "PIT": 6.0,
+      "f29": 11.4
+     },
+     "points": 123.54,
+     "custom_points": 125.04
+    }
+   ],
+   "correction": [
+    {
+     "roster_id": 1,
+     "matchup_id": 1,
+     "starters": [
+      "f01",
+      "f02",
+      "f03",
+      "f04",
+      "f05",
+      "f06",
+      "f07",
+      "f08",
+      "DEN"
+     ],
+     "starters_points": [
+      15.2,
+      23.5,
+      24.6,
+      13.9,
+      0.0,
+      8.4,
+      18.3,
+      9.0,
+      -3.0
+     ],
+     "players": [
+      "f01",
+      "f02",
+      "f03",
+      "f04",
+      "f05",
+      "f06",
+      "f07",
+      "f08",
+      "DEN",
+      "f09",
+      "f10"
+     ],
+     "players_points": {
+      "f01": 15.2,
+      "f02": 23.5,
+      "f03": 24.6,
+      "f04": 13.9,
+      "f05": 0.0,
+      "f06": 8.4,
+      "f07": 18.3,
+      "f08": 9.0,
+      "DEN": -3.0,
+      "f09": 31.5,
+      "f10": 6.1
+     },
+     "points": 109.9,
+     "custom_points": null
+    },
+    {
+     "roster_id": 2,
+     "matchup_id": 1,
+     "starters": [
+      "f21",
+      "f22",
+      "f23",
+      "f24",
+      "f25",
+      "f26",
+      "f27",
+      "f28",
+      "PIT"
+     ],
+     "starters_points": [
+      27.44,
+      21.1,
+      15.6,
+      9.8,
+      11.2,
+      7.5,
+      16.9,
+      8.0,
+      6.0
+     ],
+     "players": [
+      "f21",
+      "f22",
+      "f23",
+      "f24",
+      "f25",
+      "f26",
+      "f27",
+      "f28",
+      "PIT",
+      "f29"
+     ],
+     "players_points": {
+      "f21": 27.44,
+      "f22": 21.1,
+      "f23": 15.6,
+      "f24": 9.8,
+      "f25": 11.2,
+      "f26": 7.5,
+      "f27": 16.9,
+      "f28": 8.0,
+      "PIT": 6.0,
+      "f29": 11.4
+     },
+     "points": 123.54,
+     "custom_points": 125.04
+    }
+   ]
+  }
+ }
+}

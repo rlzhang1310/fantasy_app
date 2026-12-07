@@ -1,0 +1,55 @@
+# ESPN standard (public-league default) scoring.
+# Reception points are NOT set here: the user's Standard / Half-PPR / PPR
+# choice sets points per reception and leaves every other value intact.
+
+preset = "espn"
+label = "ESPN"
+version = "espn-2026.12.04"
+verified_on = "2026-12-04"
+
+[[sources]]
+title = "ESPN Fan Support: Scoring Formats (updated 2026-11-12)"
+url = "https://support.espn.com/hc/en-us/articles/360003914032-Scoring-Formats"
+[[sources]]
+title = "ESPN Fan Support: Defense and Special Teams (D/ST) Scoring (updated 2026-11-11)"
+url = "https://support.espn.com/hc/en-us/articles/115003847231-Defense-and-Special-Teams-D-ST-Scoring"
+
+[offense]
+pass_yds = 0.04        # 1 pt per 25 passing yards
+pass_td = 4.0
+pass_int = -2.0        # "Interceptions Thrown = -2pts"
+rush_yds = 0.1
+rec_yds = 0.1
+td = 6.0               # rushing, receiving, kick/punt return and fumble-recovery TDs are all 6
+two_pt = 2.0
+fumble_lost = -2.0
+
+[kicking]
+# [min_yards, max_yards, points] for made field goals
+fg_made = [[0, 39, 3.0], [40, 49, 4.0], [50, 59, 5.0], [60, 99, 6.0]]
+fg_missed = -1.0       # "FG Missed (any distance) = -1"
+pat_made = 1.0
+pat_missed = 0.0       # not part of ESPN standard scoring
+
+[dst]
+sack = 1.0
+interception = 2.0
+fumble_recovery = 2.0
+forced_fumble = 0.0    # custom-only on ESPN
+td = 6.0               # INT/fumble return, kick/punt return, blocked kick return TDs
+safety = 2.0
+blocked_kick = 2.0     # "Blocked Punt, PAT or FG = 2pts"
+# [min_points, max_points, fantasy_points]
+points_allowed = [[0, 0, 5.0], [1, 6, 4.0], [7, 13, 3.0], [14, 17, 1.0], [18, 27, 0.0], [28, 34, -1.0], [35, 45, -3.0], [46, 999, -5.0]]
+# Pick-sixes and fumble-return TDs by the opponent do not count against the
+# D/ST (ESPN, since 2019). Special-teams return TDs still count.
+points_allowed_definition = "exclude_opponent_defensive_td"
+# [min_yards, max_yards, fantasy_points]; see assumptions below.
+yards_allowed = [[-999, 99, 5.0], [100, 199, 3.0], [200, 299, 2.0], [300, 349, 0.0], [350, 399, -1.0], [400, 449, -3.0], [450, 499, -5.0], [500, 549, -6.0], [550, 9999, -7.0]]
+
+[assumptions]
+notes = [
+  "ESPN's D/ST page confirms yards allowed is part of standard scoring and that 0 yards allowed is worth 5 points; the other yards-allowed bracket values are not printed on the cited pages and use ESPN's long-standing default league-settings values.",
+  "ESPN says offensive points from opponent pick-sixes and fumble-return TDs do not count against the D/ST; we assume the try after such a TD still counts, as Sleeper documents explicitly.",
+  "Yards allowed uses opponent total net offensive yards (sack yardage already subtracted).",
+]

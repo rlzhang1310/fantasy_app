@@ -1,0 +1,63 @@
+{
+  "format": "fantasy-league-snapshot/1",
+  "provider": "espn",
+  "league_id": "example-league",
+  "season": 2026,
+  "name": "Example League (snapshot)",
+  "current_week": 13,
+  "my_team_id": "1",
+  "precision": 2,
+  "scoring": {
+    "pass_yd": 0.04, "pass_td": 4, "pass_int": -2, "pass_2pt": 2,
+    "rush_yd": 0.1, "rush_td": 6, "rush_2pt": 2,
+    "rec": 1, "rec_yd": 0.1, "rec_td": 6, "rec_2pt": 2, "bonus_rec_te": 0.5,
+    "fum_lost": -2,
+    "bonus_rush_yd_100": 2, "bonus_rec_yd_100": 2,
+    "fgm_0_19": 3, "fgm_20_29": 3, "fgm_30_39": 3, "fgm_40_49": 4, "fgm_50_59": 5, "fgm_60p": 6,
+    "fgmiss": -1, "xpm": 1, "xpmiss": -1,
+    "sack": 1, "int": 2, "fum_rec": 2, "ff": 0, "def_td": 6, "def_st_td": 6, "safe": 2, "blk_kick": 2,
+    "points_allowed": [[0, 0, 5], [1, 6, 4], [7, 13, 3], [14, 17, 1], [18, 27, 0], [28, 34, -1], [35, 45, -3], [46, 999, -5]],
+    "yards_allowed": [[-999, 99, 5], [100, 199, 3], [200, 299, 2], [300, 349, 0], [350, 399, -1], [400, 449, -3], [450, 499, -5], [500, 549, -6], [550, 9999, -7]]
+  },
+  "roster_slots": ["QB", "RB", "RB", "WR", "WR", "TE", "FLEX", "DEF", "K", "BN", "BN", "BN", "BN", "BN", "BN", "IR"],
+  "teams": [
+    {"team_id": "1", "name": "My Team", "owner": "me"},
+    {"team_id": "2", "name": "Rival Team", "owner": "rival"}
+  ],
+  "weeks": {
+    "13": [
+      {
+        "team_id": "1", "matchup_id": "1", "official_points": null,
+        "starters": [
+          {"slot": "QB", "name": "Josh Allen", "position": "QB", "nfl_team": "BUF", "points": null},
+          {"slot": "RB", "name": "Jahmyr Gibbs", "position": "RB", "nfl_team": "DET", "points": null},
+          {"slot": "RB", "name": "Kyren Williams", "position": "RB", "nfl_team": "LAR", "points": 14.6},
+          {"slot": "WR", "name": "Ja'Marr Chase", "position": "WR", "nfl_team": "CIN", "points": null},
+          {"slot": "WR", "name": "Puka Nacua", "position": "WR", "nfl_team": "LAR", "points": 22.0},
+          {"slot": "TE", "name": "Trey McBride", "position": "TE", "nfl_team": "ARI", "points": null},
+          {"slot": "FLEX", "empty": true},
+          {"slot": "DEF", "name": "Broncos D/ST", "position": "D/ST", "nfl_team": "DEN", "points": null},
+          {"slot": "K", "name": "Brandon Aubrey", "position": "K", "nfl_team": "DAL", "points": null}
+        ],
+        "bench": [
+          {"slot": "BN", "name": "Jaxon Smith-Njigba", "position": "WR", "nfl_team": "SEA", "points": null}
+        ]
+      },
+      {
+        "team_id": "2", "matchup_id": "1", "official_points": null,
+        "starters": [
+          {"slot": "QB", "name": "Jalen Hurts", "position": "QB", "nfl_team": "PHI", "points": null},
+          {"slot": "RB", "name": "Bijan Robinson", "position": "RB", "nfl_team": "ATL", "points": null},
+          {"slot": "RB", "name": "Derrick Henry", "position": "RB", "nfl_team": "BAL", "points": null},
+          {"slot": "WR", "name": "Justin Jefferson", "position": "WR", "nfl_team": "MIN", "points": null},
+          {"slot": "WR", "name": "CeeDee Lamb", "position": "WR", "nfl_team": "DAL", "points": null},
+          {"slot": "TE", "name": "George Kittle", "position": "TE", "nfl_team": "SF", "points": null},
+          {"slot": "FLEX", "name": "Travis Kelce", "position": "TE", "nfl_team": "KC", "points": 8.3},
+          {"slot": "DEF", "name": "Steelers D/ST", "position": "D/ST", "nfl_team": "PIT", "points": null},
+          {"slot": "K", "name": "Jake Bates", "position": "K", "nfl_team": "DET", "points": null}
+        ],
+        "bench": []
+      }
+    ]
+  }
+}

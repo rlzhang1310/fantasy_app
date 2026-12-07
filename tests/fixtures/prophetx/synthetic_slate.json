@@ -1,0 +1,18 @@
+{
+  "_note": "SYNTHETIC, not a production response. Shape follows the documented Affiliate API v4 (docs.prophetx.co/docs/market-data-integration, read 2026-12-05): data.tournaments, data.sport_events, markets keyed by event ID with nested selection arrays. Player props have no documented player field, so the player is read from the market title. Prices are chosen per test case.",
+  "recorded_at": "2026-12-04T22:40:11+00:00",
+  "synthetic": true,
+  "tournaments": [
+    {"id": 31, "name": "NFL", "sport": {"id": 1, "name": "American Football"}, "category": {"id": 7, "name": "USA", "countryCode": "US"}},
+    {"id": 44, "name": "NCAAF", "sport": {"id": 1, "name": "American Football"}, "category": null}
+  ],
+  "sport_events": {
+    "31": [
+      {"event_id": 9001, "tournament_id": 31, "tournament_name": "NFL", "name": "Cincinnati Bengals vs. Cleveland Browns",
+       "sport_name": "American Football", "scheduled": "2026-12-06T18:00:00Z", "status": "scheduled", "live_disabled": false,
+       "price_availability": "booked",
+       "competitors": [{"id": 501, "name": "Cincinnati Bengals", "side": "away"}, {"id": 502, "name": "Cleveland Browns", "side": "home"}]}
+    ]
+  },
+  "markets": {"9001": []}
+}

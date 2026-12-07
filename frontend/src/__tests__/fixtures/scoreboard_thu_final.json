@@ -1,0 +1,154 @@
+{
+ "league": {
+  "connection": "live",
+  "current_week": 13,
+  "imported_at": "2026-12-04T22:40:00+00:00",
+  "last_sync_at": "2026-12-04T22:40:00+00:00",
+  "last_sync_ok": true,
+  "league_id": "900000000000000100",
+  "league_key": "sleeper:900000000000000100:2026",
+  "name": "Fixture League",
+  "provider": "sleeper",
+  "roster_slots": [
+   "QB",
+   "RB",
+   "RB",
+   "WR",
+   "WR",
+   "TE",
+   "FLEX",
+   "K",
+   "DEF",
+   "BN",
+   "BN",
+   "BN"
+  ],
+  "scoring_gaps": [],
+  "scoring_notes": [],
+  "season": 2026,
+  "season_weeks": [
+   12,
+   13,
+   14,
+   15
+  ],
+  "sync_message": "ok",
+  "teams": [
+   {
+    "name": "Sunday Scaries",
+    "owner_name": "fixture_rival",
+    "team_id": "2"
+   },
+   {
+    "name": "Thursday Heroes",
+    "owner_name": "fixture_me",
+    "team_id": "1"
+   },
+   {
+    "name": "fixture_other",
+    "owner_name": "fixture_other",
+    "team_id": "3"
+   }
+  ],
+  "tiebreak": null,
+  "user_team_id": "1",
+  "weeks": [
+   12,
+   13
+  ]
+ },
+ "live": {
+  "active": false,
+  "clock_error": null,
+  "clock_fetched_at": null,
+  "estimate": "pace",
+  "now": "2026-12-04T22:40:00+00:00",
+  "poll_seconds": 60,
+  "scores_error": null,
+  "scores_error_at": null,
+  "scores_updated_at": "2026-12-04T22:40:00+00:00"
+ },
+ "matchups": [
+  {
+   "is_mine": true,
+   "key": "m1",
+   "kind": "regular",
+   "label": null,
+   "leg": 1,
+   "legs_total": 1,
+   "placeholders": [
+    null,
+    null
+   ],
+   "sides": [
+    {
+     "all_final": false,
+     "coverage": {
+      "projected": 9,
+      "starters": 9
+     },
+     "current_points": 37.2,
+     "expected_points": 148.42182977575405,
+     "legs": [
+      {
+       "all_final": false,
+       "lineup": true,
+       "points": 37.2,
+       "week": 13
+      }
+     ],
+     "lineup_pending": false,
+     "live_estimate": false,
+     "name": "Thursday Heroes",
+     "owner_name": "fixture_me",
+     "placeholder": null,
+     "provider_total": 37.2,
+     "started": true,
+     "team_id": "1"
+    },
+    {
+     "all_final": false,
+     "coverage": {
+      "projected": 9,
+      "starters": 9
+     },
+     "current_points": 7.5,
+     "expected_points": 114.678493800936,
+     "legs": [
+      {
+       "all_final": false,
+       "lineup": true,
+       "points": 7.5,
+       "week": 13
+      }
+     ],
+     "lineup_pending": false,
+     "live_estimate": false,
+     "name": "Sunday Scaries",
+     "owner_name": "fixture_rival",
+     "placeholder": null,
+     "provider_total": 7.5,
+     "started": true,
+     "team_id": "2"
+    }
+   ],
+   "status": "live",
+   "teams": [
+    "1",
+    "2"
+   ],
+   "weeks": [
+    13
+   ]
+  }
+ ],
+ "my_matchup": "m1",
+ "schedule": {
+  "error": null,
+  "error_at": null,
+  "fetched_at": "2026-12-04T22:40:00+00:00",
+  "freshness": "fresh",
+  "status": "published"
+ },
+ "week": 13
+}

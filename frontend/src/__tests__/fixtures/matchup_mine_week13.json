@@ -1,0 +1,1421 @@
+{
+ "bench": [],
+ "is_mine": true,
+ "league": {
+  "connection": "live",
+  "current_week": 12,
+  "imported_at": "2026-12-03T23:00:00+00:00",
+  "last_sync_at": "2026-12-03T23:00:00+00:00",
+  "last_sync_ok": true,
+  "league_id": "910000000000000200",
+  "league_key": "sleeper:910000000000000200:2026",
+  "name": "Twelve Team Test",
+  "provider": "sleeper",
+  "roster_slots": [
+   "QB",
+   "RB",
+   "RB",
+   "WR",
+   "WR",
+   "TE",
+   "FLEX",
+   "K",
+   "DEF",
+   "BN"
+  ],
+  "scoring_gaps": [],
+  "scoring_notes": [],
+  "season": 2026,
+  "season_weeks": [
+   12,
+   13,
+   14,
+   15,
+   16,
+   17
+  ],
+  "sync_message": "ok",
+  "teams": [
+   {
+    "name": "Team A",
+    "owner_name": "owner1",
+    "team_id": "1"
+   },
+   {
+    "name": "Team B",
+    "owner_name": "owner2",
+    "team_id": "2"
+   },
+   {
+    "name": "Team C",
+    "owner_name": "owner3",
+    "team_id": "3"
+   },
+   {
+    "name": "Team D",
+    "owner_name": "owner4",
+    "team_id": "4"
+   },
+   {
+    "name": "Team E",
+    "owner_name": "owner5",
+    "team_id": "5"
+   },
+   {
+    "name": "Team F",
+    "owner_name": "owner6",
+    "team_id": "6"
+   },
+   {
+    "name": "Team G",
+    "owner_name": "owner7",
+    "team_id": "7"
+   },
+   {
+    "name": "Team H",
+    "owner_name": "owner8",
+    "team_id": "8"
+   },
+   {
+    "name": "Team I",
+    "owner_name": "owner9",
+    "team_id": "9"
+   },
+   {
+    "name": "Team J",
+    "owner_name": "owner10",
+    "team_id": "10"
+   },
+   {
+    "name": "Team K",
+    "owner_name": "owner11",
+    "team_id": "11"
+   },
+   {
+    "name": "Team L",
+    "owner_name": "owner12",
+    "team_id": "12"
+   }
+  ],
+  "tiebreak": null,
+  "user_team_id": "1",
+  "weeks": [
+   12,
+   13
+  ]
+ },
+ "lineup_locked": false,
+ "lineup_updated_at": "2026-12-03T23:00:00+00:00",
+ "live": {
+  "active": false,
+  "clock_error": null,
+  "clock_fetched_at": null,
+  "estimate": "pace",
+  "now": "2026-12-03T23:00:00+00:00",
+  "poll_seconds": 60,
+  "scores_error": null,
+  "scores_error_at": null,
+  "scores_updated_at": "2026-12-03T23:00:00+00:00"
+ },
+ "matchup": {
+  "assumption": "Players are simulated independently. Real outcomes are correlated (a QB and his receivers score together; a D/ST suffers when its opponent's offense booms), so these ranges are narrower than reality and stacked lineups are more volatile than shown.",
+  "awaiting_scores": [],
+  "complete": false,
+  "coverage_gaps": [],
+  "incomplete": false,
+  "key": "f1fc37565a66d9e3f9a0739c",
+  "leg_index": 0,
+  "legs": [
+   13
+  ],
+  "live_estimate": false,
+  "mine": {
+   "adjustment": null,
+   "all_final": false,
+   "coverage": {
+    "projected": 9,
+    "starters": 9
+   },
+   "current_points": 0.0,
+   "expected_points": 105.84511981026462,
+   "legs": [
+    {
+     "adjustment": null,
+     "all_final": false,
+     "coverage": {
+      "projected": 9,
+      "starters": 9
+     },
+     "expected": 105.84511981026462,
+     "lineup": true,
+     "official": 0.0,
+     "points": 0.0,
+     "started": false,
+     "starters_remaining": 9,
+     "week": 13
+    }
+   ],
+   "lineup_pending": false,
+   "live_pace": [],
+   "live_using_pregame": [],
+   "name": "Team A",
+   "owner_name": "owner1",
+   "provider_total": 0.0,
+   "started": false,
+   "starters": [
+    {
+     "actual": null,
+     "actual_source": null,
+     "clock": null,
+     "contribution": "forecast",
+     "forecast": {
+      "basis": "latest pregame",
+      "complete": true,
+      "mean": 13.145113498556764,
+      "p10": 6.6000000000000005,
+      "p50": 12.8,
+      "p90": 20.1,
+      "snapshot_time": "2026-12-04T01:14:59+00:00"
+     },
+     "fraction_remaining": null,
+     "game_id": "2026_13_KC_LA",
+     "gaps": [],
+     "kickoff_utc": "2026-12-04T01:15:00+00:00",
+     "leg": null,
+     "live_points": null,
+     "mapping": "name+team",
+     "name": "Matthew Stafford",
+     "nfl_team": "LA",
+     "notes": [],
+     "opponent": "KC",
+     "percentile": null,
+     "position": "QB",
+     "projected_final": 13.145113498556764,
+     "projection_basis": "pregame",
+     "remaining": null,
+     "slot": "QB",
+     "slot_label": "QB",
+     "state": "upcoming",
+     "subject_id": "00-0026498"
+    },
+    {
+     "actual": null,
+     "actual_source": null,
+     "clock": null,
+     "contribution": "forecast",
+     "forecast": {
+      "basis": "latest pregame",
+      "complete": true,
+      "mean": 20.300236862755348,
+      "p10": 10.9,
+      "p50": 19.6,
+      "p90": 30.400000000000002,
+      "snapshot_time": "2026-12-04T22:40:11.707331+00:00"
+     },
+     "fraction_remaining": null,
+     "game_id": "2026_13_SF_NYG",
+     "gaps": [],
+     "kickoff_utc": "2026-12-06T18:00:00+00:00",
+     "leg": null,
+     "live_points": null,
+     "mapping": "name+team",
+     "name": "Christian McCaffrey",
+     "nfl_team": "SF",
+     "notes": [],
+     "opponent": "NYG",
+     "percentile": null,
+     "position": "RB",
+     "projected_final": 20.300236862755348,
+     "projection_basis": "pregame",
+     "remaining": null,
+     "slot": "RB",
+     "slot_label": "RB",
+     "state": "upcoming",
+     "subject_id": "00-0033280"
+    },
+    {
+     "actual": null,
+     "actual_source": null,
+     "clock": null,
+     "contribution": "forecast",
+     "forecast": {
+      "basis": "latest pregame",
+      "complete": true,
+      "mean": 9.884051732785133,
+      "p10": 3.6,
+      "p50": 9.1,
+      "p90": 17.3,
+      "snapshot_time": "2026-12-04T22:40:11.707331+00:00"
+     },
+     "fraction_remaining": null,
+     "game_id": "2026_13_CAR_MIN",
+     "gaps": [],
+     "kickoff_utc": "2026-12-06T21:25:00+00:00",
+     "leg": null,
+     "live_points": null,
+     "mapping": "name+team",
+     "name": "Aaron Jones",
+     "nfl_team": "MIN",
+     "notes": [],
+     "opponent": "CAR",
+     "percentile": null,
+     "position": "RB",
+     "projected_final": 9.884051732785133,
+     "projection_basis": "pregame",
+     "remaining": null,
+     "slot": "RB",
+     "slot_label": "RB",
+     "state": "upcoming",
+     "subject_id": "00-0033293"
+    },
+    {
+     "actual": null,
+     "actual_source": null,
+     "clock": null,
+     "contribution": "forecast",
+     "forecast": {
+      "basis": "latest pregame",
+      "complete": true,
+      "mean": 7.716277506642179,
+      "p10": 2.9000000000000004,
+      "p50": 6.9,
+      "p90": 13.700000000000001,
+      "snapshot_time": "2026-12-04T22:40:11.707331+00:00"
+     },
+     "fraction_remaining": null,
+     "game_id": "2026_13_SF_NYG",
+     "gaps": [],
+     "kickoff_utc": "2026-12-06T18:00:00+00:00",
+     "leg": null,
+     "live_points": null,
+     "mapping": "name+team",
+     "name": "Keenan Allen",
+     "nfl_team": "SF",
+     "notes": [],
+     "opponent": "NYG",
+     "percentile": null,
+     "position": "WR",
+     "projected_final": 7.716277506642179,
+     "projection_basis": "pregame",
+     "remaining": null,
+     "slot": "WR",
+     "slot_label": "WR",
+     "state": "upcoming",
+     "subject_id": "00-0030279"
+    },
+    {
+     "actual": null,
+     "actual_source": null,
+     "clock": null,
+     "contribution": "forecast",
+     "forecast": {
+      "basis": "latest pregame",
+      "complete": true,
+      "mean": 11.843430849935345,
+      "p10": 5.300000000000001,
+      "p50": 11.100000000000001,
+      "p90": 19.200000000000003,
+      "snapshot_time": "2026-12-04T22:40:11.707331+00:00"
+     },
+     "fraction_remaining": null,
+     "game_id": "2026_13_WAS_TEN",
+     "gaps": [],
+     "kickoff_utc": "2026-12-06T18:00:00+00:00",
+     "leg": null,
+     "live_points": null,
+     "mapping": "name+team",
+     "name": "Stefon Diggs",
+     "nfl_team": "WAS",
+     "notes": [],
+     "opponent": "TEN",
+     "percentile": null,
+     "position": "WR",
+     "projected_final": 11.843430849935345,
+     "projection_basis": "pregame",
+     "remaining": null,
+     "slot": "WR",
+     "slot_label": "WR",
+     "state": "upcoming",
+     "subject_id": "00-0031588"
+    },
+    {
+     "actual": null,
+     "actual_source": null,
+     "clock": null,
+     "contribution": "forecast",
+     "forecast": {
+      "basis": "latest pregame",
+      "complete": true,
+      "mean": 13.344008801505822,
+      "p10": 6.1000000000000005,
+      "p50": 12.600000000000001,
+      "p90": 21.3,
+      "snapshot_time": "2026-12-04T01:14:59+00:00"
+     },
+     "fraction_remaining": null,
+     "game_id": "2026_13_KC_LA",
+     "gaps": [],
+     "kickoff_utc": "2026-12-04T01:15:00+00:00",
+     "leg": null,
+     "live_points": null,
+     "mapping": "name+team",
+     "name": "Travis Kelce",
+     "nfl_team": "KC",
+     "notes": [],
+     "opponent": "LA",
+     "percentile": null,
+     "position": "TE",
+     "projected_final": 13.344008801505822,
+     "projection_basis": "pregame",
+     "remaining": null,
+     "slot": "TE",
+     "slot_label": "TE",
+     "state": "upcoming",
+     "subject_id": "00-0030506"
+    },
+    {
+     "actual": null,
+     "actual_source": null,
+     "clock": null,
+     "contribution": "forecast",
+     "forecast": {
+      "basis": "latest pregame",
+      "complete": true,
+      "mean": 12.50815687769358,
+      "p10": 5.5,
+      "p50": 11.8,
+      "p90": 20.3,
+      "snapshot_time": "2026-12-04T22:40:11.707331+00:00"
+     },
+     "fraction_remaining": null,
+     "game_id": "2026_13_DET_ATL",
+     "gaps": [],
+     "kickoff_utc": "2026-12-06T18:00:00+00:00",
+     "leg": null,
+     "live_points": null,
+     "mapping": "name+team",
+     "name": "Jameson Williams",
+     "nfl_team": "DET",
+     "notes": [],
+     "opponent": "ATL",
+     "percentile": null,
+     "position": "WR",
+     "projected_final": 12.50815687769358,
+     "projection_basis": "pregame",
+     "remaining": null,
+     "slot": "FLEX",
+     "slot_label": "FLEX",
+     "state": "upcoming",
+     "subject_id": "00-0037240"
+    },
+    {
+     "actual": null,
+     "actual_source": null,
+     "clock": null,
+     "contribution": "forecast",
+     "forecast": {
+      "basis": "latest pregame",
+      "complete": true,
+      "mean": 8.570465167652983,
+      "p10": 3.0,
+      "p50": 8.0,
+      "p90": 15.0,
+      "snapshot_time": "2026-12-04T22:40:11.707331+00:00"
+     },
+     "fraction_remaining": null,
+     "game_id": "2026_13_PHI_ARI",
+     "gaps": [],
+     "kickoff_utc": "2026-12-06T21:05:00+00:00",
+     "leg": null,
+     "live_points": null,
+     "mapping": "team defense",
+     "name": "ARI D/ST",
+     "nfl_team": "ARI",
+     "notes": [],
+     "opponent": "PHI",
+     "percentile": null,
+     "position": "D/ST",
+     "projected_final": 8.570465167652983,
+     "projection_basis": "pregame",
+     "remaining": null,
+     "slot": "DEF",
+     "slot_label": "D/ST",
+     "state": "upcoming",
+     "subject_id": "DST_ARI"
+    },
+    {
+     "actual": null,
+     "actual_source": null,
+     "clock": null,
+     "contribution": "forecast",
+     "forecast": {
+      "basis": "latest pregame",
+      "complete": true,
+      "mean": 8.533378512737476,
+      "p10": 2.0,
+      "p50": 7.7,
+      "p90": 15.8,
+      "snapshot_time": "2026-12-04T01:14:59+00:00"
+     },
+     "fraction_remaining": null,
+     "game_id": "2026_13_KC_LA",
+     "gaps": [],
+     "kickoff_utc": "2026-12-04T01:15:00+00:00",
+     "leg": null,
+     "live_points": null,
+     "mapping": "name+team",
+     "name": "Justin Tucker",
+     "nfl_team": "KC",
+     "notes": [],
+     "opponent": "LA",
+     "percentile": null,
+     "position": "K",
+     "projected_final": 8.533378512737476,
+     "projection_basis": "pregame",
+     "remaining": null,
+     "slot": "K",
+     "slot_label": "K",
+     "state": "upcoming",
+     "subject_id": "00-0029597"
+    }
+   ],
+   "starters_remaining": 9,
+   "team_id": "1"
+  },
+  "opponent": {
+   "adjustment": null,
+   "all_final": false,
+   "coverage": {
+    "projected": 9,
+    "starters": 9
+   },
+   "current_points": 0.0,
+   "expected_points": 94.49418406857845,
+   "legs": [
+    {
+     "adjustment": null,
+     "all_final": false,
+     "coverage": {
+      "projected": 9,
+      "starters": 9
+     },
+     "expected": 94.49418406857845,
+     "lineup": true,
+     "official": 0.0,
+     "points": 0.0,
+     "started": false,
+     "starters_remaining": 9,
+     "week": 13
+    }
+   ],
+   "lineup_pending": false,
+   "live_pace": [],
+   "live_using_pregame": [],
+   "name": "Team J",
+   "owner_name": "owner10",
+   "provider_total": 0.0,
+   "started": false,
+   "starters": [
+    {
+     "actual": null,
+     "actual_source": null,
+     "clock": null,
+     "contribution": "forecast",
+     "forecast": {
+      "basis": "latest pregame",
+      "complete": true,
+      "mean": 15.834056654456935,
+      "p10": 8.1,
+      "p50": 15.200000000000001,
+      "p90": 24.400000000000002,
+      "snapshot_time": "2026-12-04T22:40:11.707331+00:00"
+     },
+     "fraction_remaining": null,
+     "game_id": "2026_13_JAX_CHI",
+     "gaps": [],
+     "kickoff_utc": "2026-12-06T18:00:00+00:00",
+     "leg": null,
+     "live_points": null,
+     "mapping": "name+team",
+     "name": "Trevor Lawrence",
+     "nfl_team": "JAX",
+     "notes": [],
+     "opponent": "CHI",
+     "percentile": null,
+     "position": "QB",
+     "projected_final": 15.834056654456935,
+     "projection_basis": "pregame",
+     "remaining": null,
+     "slot": "QB",
+     "slot_label": "QB",
+     "state": "upcoming",
+     "subject_id": "00-0036971"
+    },
+    {
+     "actual": null,
+     "actual_source": null,
+     "clock": null,
+     "contribution": "forecast",
+     "forecast": {
+      "basis": "latest pregame",
+      "complete": true,
+      "mean": 13.324414402236174,
+      "p10": 6.1000000000000005,
+      "p50": 12.600000000000001,
+      "p90": 21.5,
+      "snapshot_time": "2026-12-04T01:14:59+00:00"
+     },
+     "fraction_remaining": null,
+     "game_id": "2026_13_KC_LA",
+     "gaps": [],
+     "kickoff_utc": "2026-12-04T01:15:00+00:00",
+     "leg": null,
+     "live_points": null,
+     "mapping": "name+team",
+     "name": "Kyren Williams",
+     "nfl_team": "LA",
+     "notes": [],
+     "opponent": "KC",
+     "percentile": null,
+     "position": "RB",
+     "projected_final": 13.324414402236174,
+     "projection_basis": "pregame",
+     "remaining": null,
+     "slot": "RB",
+     "slot_label": "RB",
+     "state": "upcoming",
+     "subject_id": "00-0037840"
+    },
+    {
+     "actual": null,
+     "actual_source": null,
+     "clock": null,
+     "contribution": "forecast",
+     "forecast": {
+      "basis": "latest pregame",
+      "complete": true,
+      "mean": 15.7709358477523,
+      "p10": 7.2,
+      "p50": 15.0,
+      "p90": 25.3,
+      "snapshot_time": "2026-12-04T01:14:59+00:00"
+     },
+     "fraction_remaining": null,
+     "game_id": "2026_13_KC_LA",
+     "gaps": [],
+     "kickoff_utc": "2026-12-04T01:15:00+00:00",
+     "leg": null,
+     "live_points": null,
+     "mapping": "name+team",
+     "name": "Kenneth Walker III",
+     "nfl_team": "KC",
+     "notes": [],
+     "opponent": "LA",
+     "percentile": null,
+     "position": "RB",
+     "projected_final": 15.7709358477523,
+     "projection_basis": "pregame",
+     "remaining": null,
+     "slot": "RB",
+     "slot_label": "RB",
+     "state": "upcoming",
+     "subject_id": "00-0038134"
+    },
+    {
+     "actual": null,
+     "actual_source": null,
+     "clock": null,
+     "contribution": "forecast",
+     "forecast": {
+      "basis": "latest pregame",
+      "complete": true,
+      "mean": 7.013078600622265,
+      "p10": 2.4000000000000004,
+      "p50": 6.300000000000001,
+      "p90": 12.5,
+      "snapshot_time": "2026-12-04T22:40:11.707331+00:00"
+     },
+     "fraction_remaining": null,
+     "game_id": "2026_13_PHI_ARI",
+     "gaps": [],
+     "kickoff_utc": "2026-12-06T21:05:00+00:00",
+     "leg": null,
+     "live_points": null,
+     "mapping": "name+team",
+     "name": "Simi Fehoko",
+     "nfl_team": "ARI",
+     "notes": [],
+     "opponent": "PHI",
+     "percentile": null,
+     "position": "WR",
+     "projected_final": 7.013078600622265,
+     "projection_basis": "pregame",
+     "remaining": null,
+     "slot": "WR",
+     "slot_label": "WR",
+     "state": "upcoming",
+     "subject_id": "00-0036646"
+    },
+    {
+     "actual": null,
+     "actual_source": null,
+     "clock": null,
+     "contribution": "forecast",
+     "forecast": {
+      "basis": "latest pregame",
+      "complete": true,
+      "mean": 2.9455771377969366,
+      "p10": 0.0,
+      "p50": 2.0,
+      "p90": 7.0,
+      "snapshot_time": "2026-12-04T01:14:59+00:00"
+     },
+     "fraction_remaining": null,
+     "game_id": "2026_13_KC_LA",
+     "gaps": [],
+     "kickoff_utc": "2026-12-04T01:15:00+00:00",
+     "leg": null,
+     "live_points": null,
+     "mapping": "name+team",
+     "name": "Tutu Atwell",
+     "nfl_team": "LA",
+     "notes": [],
+     "opponent": "KC",
+     "percentile": null,
+     "position": "WR",
+     "projected_final": 2.9455771377969366,
+     "projection_basis": "pregame",
+     "remaining": null,
+     "slot": "WR",
+     "slot_label": "WR",
+     "state": "upcoming",
+     "subject_id": "00-0036849"
+    },
+    {
+     "actual": null,
+     "actual_source": null,
+     "clock": null,
+     "contribution": "forecast",
+     "forecast": {
+      "basis": "latest pregame",
+      "complete": true,
+      "mean": 14.340549246804583,
+      "p10": 7.2,
+      "p50": 13.700000000000001,
+      "p90": 22.3,
+      "snapshot_time": "2026-12-04T22:40:11.707331+00:00"
+     },
+     "fraction_remaining": null,
+     "game_id": "2026_13_CAR_MIN",
+     "gaps": [],
+     "kickoff_utc": "2026-12-06T21:25:00+00:00",
+     "leg": null,
+     "live_points": null,
+     "mapping": "name+team",
+     "name": "T.J. Hockenson",
+     "nfl_team": "MIN",
+     "notes": [],
+     "opponent": "CAR",
+     "percentile": null,
+     "position": "TE",
+     "projected_final": 14.340549246804583,
+     "projection_basis": "pregame",
+     "remaining": null,
+     "slot": "TE",
+     "slot_label": "TE",
+     "state": "upcoming",
+     "subject_id": "00-0035229"
+    },
+    {
+     "actual": null,
+     "actual_source": null,
+     "clock": null,
+     "contribution": "forecast",
+     "forecast": {
+      "basis": "latest pregame",
+      "complete": true,
+      "mean": 6.661105086586948,
+      "p10": 2.2,
+      "p50": 5.9,
+      "p90": 12.100000000000001,
+      "snapshot_time": "2026-12-04T22:40:11.707331+00:00"
+     },
+     "fraction_remaining": null,
+     "game_id": "2026_13_HOU_PIT",
+     "gaps": [],
+     "kickoff_utc": "2026-12-07T01:20:00+00:00",
+     "leg": null,
+     "live_points": null,
+     "mapping": "name+team",
+     "name": "Xavier Hutchinson",
+     "nfl_team": "HOU",
+     "notes": [],
+     "opponent": "PIT",
+     "percentile": null,
+     "position": "WR",
+     "projected_final": 6.661105086586948,
+     "projection_basis": "pregame",
+     "remaining": null,
+     "slot": "FLEX",
+     "slot_label": "FLEX",
+     "state": "upcoming",
+     "subject_id": "00-0038618"
+    },
+    {
+     "actual": null,
+     "actual_source": null,
+     "clock": null,
+     "contribution": "forecast",
+     "forecast": {
+      "basis": "latest pregame",
+      "complete": true,
+      "mean": 9.531557170221005,
+      "p10": 3.0,
+      "p50": 9.0,
+      "p90": 16.0,
+      "snapshot_time": "2026-12-04T22:40:11.707331+00:00"
+     },
+     "fraction_remaining": null,
+     "game_id": "2026_13_GB_NO",
+     "gaps": [],
+     "kickoff_utc": "2026-12-06T18:00:00+00:00",
+     "leg": null,
+     "live_points": null,
+     "mapping": "team defense",
+     "name": "GB D/ST",
+     "nfl_team": "GB",
+     "notes": [],
+     "opponent": "NO",
+     "percentile": null,
+     "position": "D/ST",
+     "projected_final": 9.531557170221005,
+     "projection_basis": "pregame",
+     "remaining": null,
+     "slot": "DEF",
+     "slot_label": "D/ST",
+     "state": "upcoming",
+     "subject_id": "DST_GB"
+    },
+    {
+     "actual": null,
+     "actual_source": null,
+     "clock": null,
+     "contribution": "forecast",
+     "forecast": {
+      "basis": "latest pregame",
+      "complete": true,
+      "mean": 9.072909922101308,
+      "p10": 2.8000000000000003,
+      "p50": 8.6,
+      "p90": 15.4,
+      "snapshot_time": "2026-12-04T22:40:11.707331+00:00"
+     },
+     "fraction_remaining": null,
+     "game_id": "2026_13_LAC_TB",
+     "gaps": [],
+     "kickoff_utc": "2026-12-06T18:00:00+00:00",
+     "leg": null,
+     "live_points": null,
+     "mapping": "name+team",
+     "name": "Chase McLaughlin",
+     "nfl_team": "TB",
+     "notes": [],
+     "opponent": "LAC",
+     "percentile": null,
+     "position": "K",
+     "projected_final": 9.072909922101308,
+     "projection_basis": "pregame",
+     "remaining": null,
+     "slot": "K",
+     "slot_label": "K",
+     "state": "upcoming",
+     "subject_id": "00-0035358"
+    }
+   ],
+   "starters_remaining": 9,
+   "team_id": "10"
+  },
+  "precision": 2,
+  "probability_withheld": false,
+  "result": null,
+  "scoring_notes": [],
+  "simulation": {
+   "draws": 20000,
+   "margin": {
+    "collapsed": false,
+    "histogram": {
+     "bins": [
+      {
+       "p": 5e-05,
+       "x0": -90.0,
+       "x1": -85.0
+      },
+      {
+       "p": 5e-05,
+       "x0": -85.0,
+       "x1": -80.0
+      },
+      {
+       "p": 5e-05,
+       "x0": -80.0,
+       "x1": -75.0
+      },
+      {
+       "p": 0.00035,
+       "x0": -75.0,
+       "x1": -70.0
+      },
+      {
+       "p": 0.00015,
+       "x0": -70.0,
+       "x1": -65.0
+      },
+      {
+       "p": 0.0005,
+       "x0": -65.0,
+       "x1": -60.0
+      },
+      {
+       "p": 0.0008,
+       "x0": -60.0,
+       "x1": -55.0
+      },
+      {
+       "p": 0.0021,
+       "x0": -55.0,
+       "x1": -50.0
+      },
+      {
+       "p": 0.0033,
+       "x0": -50.0,
+       "x1": -45.0
+      },
+      {
+       "p": 0.0049,
+       "x0": -45.0,
+       "x1": -40.0
+      },
+      {
+       "p": 0.00935,
+       "x0": -40.0,
+       "x1": -35.0
+      },
+      {
+       "p": 0.01365,
+       "x0": -35.0,
+       "x1": -30.0
+      },
+      {
+       "p": 0.02085,
+       "x0": -30.0,
+       "x1": -25.0
+      },
+      {
+       "p": 0.0294,
+       "x0": -25.0,
+       "x1": -20.0
+      },
+      {
+       "p": 0.0419,
+       "x0": -20.0,
+       "x1": -15.0
+      },
+      {
+       "p": 0.05115,
+       "x0": -15.0,
+       "x1": -10.0
+      },
+      {
+       "p": 0.05925,
+       "x0": -10.0,
+       "x1": -5.0
+      },
+      {
+       "p": 0.0709,
+       "x0": -5.0,
+       "x1": 0.0
+      },
+      {
+       "p": 0.07705,
+       "x0": 0.0,
+       "x1": 5.0
+      },
+      {
+       "p": 0.08455,
+       "x0": 5.0,
+       "x1": 10.0
+      },
+      {
+       "p": 0.08695,
+       "x0": 10.0,
+       "x1": 15.0
+      },
+      {
+       "p": 0.0835,
+       "x0": 15.0,
+       "x1": 20.0
+      },
+      {
+       "p": 0.0733,
+       "x0": 20.0,
+       "x1": 25.0
+      },
+      {
+       "p": 0.0675,
+       "x0": 25.0,
+       "x1": 30.0
+      },
+      {
+       "p": 0.05895,
+       "x0": 30.0,
+       "x1": 35.0
+      },
+      {
+       "p": 0.04525,
+       "x0": 35.0,
+       "x1": 40.0
+      },
+      {
+       "p": 0.03545,
+       "x0": 40.0,
+       "x1": 45.0
+      },
+      {
+       "p": 0.02635,
+       "x0": 45.0,
+       "x1": 50.0
+      },
+      {
+       "p": 0.0191,
+       "x0": 50.0,
+       "x1": 55.0
+      },
+      {
+       "p": 0.0114,
+       "x0": 55.0,
+       "x1": 60.0
+      },
+      {
+       "p": 0.00885,
+       "x0": 60.0,
+       "x1": 65.0
+      },
+      {
+       "p": 0.0052,
+       "x0": 65.0,
+       "x1": 70.0
+      },
+      {
+       "p": 0.0028,
+       "x0": 70.0,
+       "x1": 75.0
+      },
+      {
+       "p": 0.00185,
+       "x0": 75.0,
+       "x1": 80.0
+      },
+      {
+       "p": 0.0015,
+       "x0": 80.0,
+       "x1": 85.0
+      },
+      {
+       "p": 0.00075,
+       "x0": 85.0,
+       "x1": 90.0
+      },
+      {
+       "p": 0.00045,
+       "x0": 90.0,
+       "x1": 95.0
+      },
+      {
+       "p": 0.00025,
+       "x0": 95.0,
+       "x1": 100.0
+      },
+      {
+       "p": 0.00015,
+       "x0": 100.0,
+       "x1": 105.0
+      },
+      {
+       "p": 5e-05,
+       "x0": 105.0,
+       "x1": 110.0
+      },
+      {
+       "p": 5e-05,
+       "x0": 110.0,
+       "x1": 115.0
+      },
+      {
+       "p": 5e-05,
+       "x0": 115.0,
+       "x1": 120.0
+      }
+     ],
+     "width": 5.0
+    },
+    "loss": 0.30870000000000003,
+    "mean": 11.350935741686172,
+    "median": 11.7,
+    "p05": -26.3,
+    "p10": -18.2,
+    "p90": 41.7,
+    "p95": 50.5,
+    "tie": 0.0015,
+    "win": 0.6898
+   },
+   "opponent": {
+    "collapsed": false,
+    "histogram": {
+     "bins": [
+      {
+       "p": 5e-05,
+       "x0": 37.5,
+       "x1": 42.5
+      },
+      {
+       "p": 0.00045,
+       "x0": 42.5,
+       "x1": 47.5
+      },
+      {
+       "p": 0.0013,
+       "x0": 47.5,
+       "x1": 52.5
+      },
+      {
+       "p": 0.00385,
+       "x0": 52.5,
+       "x1": 57.5
+      },
+      {
+       "p": 0.01205,
+       "x0": 57.5,
+       "x1": 62.5
+      },
+      {
+       "p": 0.0232,
+       "x0": 62.5,
+       "x1": 67.5
+      },
+      {
+       "p": 0.0405,
+       "x0": 67.5,
+       "x1": 72.5
+      },
+      {
+       "p": 0.0675,
+       "x0": 72.5,
+       "x1": 77.5
+      },
+      {
+       "p": 0.0905,
+       "x0": 77.5,
+       "x1": 82.5
+      },
+      {
+       "p": 0.1118,
+       "x0": 82.5,
+       "x1": 87.5
+      },
+      {
+       "p": 0.1238,
+       "x0": 87.5,
+       "x1": 92.5
+      },
+      {
+       "p": 0.1219,
+       "x0": 92.5,
+       "x1": 97.5
+      },
+      {
+       "p": 0.1105,
+       "x0": 97.5,
+       "x1": 102.5
+      },
+      {
+       "p": 0.09345,
+       "x0": 102.5,
+       "x1": 107.5
+      },
+      {
+       "p": 0.0721,
+       "x0": 107.5,
+       "x1": 112.5
+      },
+      {
+       "p": 0.0504,
+       "x0": 112.5,
+       "x1": 117.5
+      },
+      {
+       "p": 0.0316,
+       "x0": 117.5,
+       "x1": 122.5
+      },
+      {
+       "p": 0.021,
+       "x0": 122.5,
+       "x1": 127.5
+      },
+      {
+       "p": 0.0115,
+       "x0": 127.5,
+       "x1": 132.5
+      },
+      {
+       "p": 0.006,
+       "x0": 132.5,
+       "x1": 137.5
+      },
+      {
+       "p": 0.0035,
+       "x0": 137.5,
+       "x1": 142.5
+      },
+      {
+       "p": 0.00165,
+       "x0": 142.5,
+       "x1": 147.5
+      },
+      {
+       "p": 0.0007,
+       "x0": 147.5,
+       "x1": 152.5
+      },
+      {
+       "p": 0.00035,
+       "x0": 152.5,
+       "x1": 157.5
+      },
+      {
+       "p": 0.00025,
+       "x0": 157.5,
+       "x1": 162.5
+      },
+      {
+       "p": 5e-05,
+       "x0": 162.5,
+       "x1": 167.5
+      },
+      {
+       "p": 5e-05,
+       "x0": 167.5,
+       "x1": 172.5
+      }
+     ],
+     "width": 5.0
+    },
+    "mean": 94.49418406857845,
+    "median": 93.4,
+    "p05": 68.8,
+    "p10": 74.0,
+    "p90": 114.9,
+    "p95": 121.5
+   },
+   "team": {
+    "collapsed": false,
+    "histogram": {
+     "bins": [
+      {
+       "p": 0.0001,
+       "x0": 42.5,
+       "x1": 47.5
+      },
+      {
+       "p": 0.0001,
+       "x0": 47.5,
+       "x1": 52.5
+      },
+      {
+       "p": 0.00025,
+       "x0": 52.5,
+       "x1": 57.5
+      },
+      {
+       "p": 0.0017,
+       "x0": 57.5,
+       "x1": 62.5
+      },
+      {
+       "p": 0.00505,
+       "x0": 62.5,
+       "x1": 67.5
+      },
+      {
+       "p": 0.0098,
+       "x0": 67.5,
+       "x1": 72.5
+      },
+      {
+       "p": 0.0226,
+       "x0": 72.5,
+       "x1": 77.5
+      },
+      {
+       "p": 0.03825,
+       "x0": 77.5,
+       "x1": 82.5
+      },
+      {
+       "p": 0.06165,
+       "x0": 82.5,
+       "x1": 87.5
+      },
+      {
+       "p": 0.08275,
+       "x0": 87.5,
+       "x1": 92.5
+      },
+      {
+       "p": 0.1018,
+       "x0": 92.5,
+       "x1": 97.5
+      },
+      {
+       "p": 0.11315,
+       "x0": 97.5,
+       "x1": 102.5
+      },
+      {
+       "p": 0.1144,
+       "x0": 102.5,
+       "x1": 107.5
+      },
+      {
+       "p": 0.11345,
+       "x0": 107.5,
+       "x1": 112.5
+      },
+      {
+       "p": 0.0947,
+       "x0": 112.5,
+       "x1": 117.5
+      },
+      {
+       "p": 0.07705,
+       "x0": 117.5,
+       "x1": 122.5
+      },
+      {
+       "p": 0.05445,
+       "x0": 122.5,
+       "x1": 127.5
+      },
+      {
+       "p": 0.04225,
+       "x0": 127.5,
+       "x1": 132.5
+      },
+      {
+       "p": 0.02575,
+       "x0": 132.5,
+       "x1": 137.5
+      },
+      {
+       "p": 0.01695,
+       "x0": 137.5,
+       "x1": 142.5
+      },
+      {
+       "p": 0.01075,
+       "x0": 142.5,
+       "x1": 147.5
+      },
+      {
+       "p": 0.006,
+       "x0": 147.5,
+       "x1": 152.5
+      },
+      {
+       "p": 0.00365,
+       "x0": 152.5,
+       "x1": 157.5
+      },
+      {
+       "p": 0.00145,
+       "x0": 157.5,
+       "x1": 162.5
+      },
+      {
+       "p": 0.00095,
+       "x0": 162.5,
+       "x1": 167.5
+      },
+      {
+       "p": 0.0005,
+       "x0": 167.5,
+       "x1": 172.5
+      },
+      {
+       "p": 0.00025,
+       "x0": 172.5,
+       "x1": 177.5
+      },
+      {
+       "p": 0.0001,
+       "x0": 177.5,
+       "x1": 182.5
+      },
+      {
+       "p": 0.0,
+       "x0": 182.5,
+       "x1": 187.5
+      },
+      {
+       "p": 5e-05,
+       "x0": 187.5,
+       "x1": 192.5
+      },
+      {
+       "p": 5e-05,
+       "x0": 192.5,
+       "x1": 197.5
+      },
+      {
+       "p": 5e-05,
+       "x0": 197.5,
+       "x1": 202.5
+      }
+     ],
+     "width": 5.0
+    },
+    "mean": 105.84511981026462,
+    "median": 105.3,
+    "p05": 79.0,
+    "p10": 84.5,
+    "p90": 128.3,
+    "p95": 135.5
+   }
+  },
+  "starters_remaining": 18,
+  "tiebreak": null,
+  "week": 13
+ },
+ "opponent_bench": [],
+ "opponent_placeholder": null,
+ "pairing": {
+  "key": "m5",
+  "kind": "regular",
+  "label": null,
+  "leg": 1,
+  "legs_total": 1,
+  "placeholders": [
+   null,
+   null
+  ],
+  "teams": [
+   "1",
+   "10"
+  ],
+  "weeks": [
+   13
+  ]
+ },
+ "team_id": "1",
+ "week": 13
+}

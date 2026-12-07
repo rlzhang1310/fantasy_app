@@ -1,0 +1,562 @@
+{
+ "league": {
+  "connection": "live",
+  "current_week": 12,
+  "imported_at": "2026-12-03T23:00:00+00:00",
+  "last_sync_at": "2026-12-03T23:00:00+00:00",
+  "last_sync_ok": true,
+  "league_id": "910000000000000200",
+  "league_key": "sleeper:910000000000000200:2026",
+  "name": "Twelve Team Test",
+  "provider": "sleeper",
+  "roster_slots": [
+   "QB",
+   "RB",
+   "RB",
+   "WR",
+   "WR",
+   "TE",
+   "FLEX",
+   "K",
+   "DEF",
+   "BN"
+  ],
+  "scoring_gaps": [],
+  "scoring_notes": [],
+  "season": 2026,
+  "season_weeks": [
+   12,
+   13,
+   14,
+   15,
+   16,
+   17
+  ],
+  "sync_message": "ok",
+  "teams": [
+   {
+    "name": "Team A",
+    "owner_name": "owner1",
+    "team_id": "1"
+   },
+   {
+    "name": "Team B",
+    "owner_name": "owner2",
+    "team_id": "2"
+   },
+   {
+    "name": "Team C",
+    "owner_name": "owner3",
+    "team_id": "3"
+   },
+   {
+    "name": "Team D",
+    "owner_name": "owner4",
+    "team_id": "4"
+   },
+   {
+    "name": "Team E",
+    "owner_name": "owner5",
+    "team_id": "5"
+   },
+   {
+    "name": "Team F",
+    "owner_name": "owner6",
+    "team_id": "6"
+   },
+   {
+    "name": "Team G",
+    "owner_name": "owner7",
+    "team_id": "7"
+   },
+   {
+    "name": "Team H",
+    "owner_name": "owner8",
+    "team_id": "8"
+   },
+   {
+    "name": "Team I",
+    "owner_name": "owner9",
+    "team_id": "9"
+   },
+   {
+    "name": "Team J",
+    "owner_name": "owner10",
+    "team_id": "10"
+   },
+   {
+    "name": "Team K",
+    "owner_name": "owner11",
+    "team_id": "11"
+   },
+   {
+    "name": "Team L",
+    "owner_name": "owner12",
+    "team_id": "12"
+   }
+  ],
+  "tiebreak": null,
+  "user_team_id": "1",
+  "weeks": [
+   12,
+   13
+  ]
+ },
+ "live": {
+  "active": false,
+  "clock_error": null,
+  "clock_fetched_at": null,
+  "estimate": "pace",
+  "now": "2026-12-03T23:00:00+00:00",
+  "poll_seconds": 60,
+  "scores_error": null,
+  "scores_error_at": null,
+  "scores_updated_at": "2026-12-03T23:00:00+00:00"
+ },
+ "matchups": [
+  {
+   "is_mine": true,
+   "key": "m5",
+   "kind": "regular",
+   "label": null,
+   "leg": 1,
+   "legs_total": 1,
+   "placeholders": [
+    null,
+    null
+   ],
+   "sides": [
+    {
+     "all_final": false,
+     "coverage": {
+      "projected": 9,
+      "starters": 9
+     },
+     "current_points": 0.0,
+     "expected_points": 105.84511981026462,
+     "legs": [
+      {
+       "all_final": false,
+       "lineup": true,
+       "points": 0.0,
+       "week": 13
+      }
+     ],
+     "lineup_pending": false,
+     "live_estimate": false,
+     "name": "Team A",
+     "owner_name": "owner1",
+     "placeholder": null,
+     "provider_total": 0.0,
+     "started": false,
+     "team_id": "1"
+    },
+    {
+     "all_final": false,
+     "coverage": {
+      "projected": 9,
+      "starters": 9
+     },
+     "current_points": 0.0,
+     "expected_points": 94.49418406857845,
+     "legs": [
+      {
+       "all_final": false,
+       "lineup": true,
+       "points": 0.0,
+       "week": 13
+      }
+     ],
+     "lineup_pending": false,
+     "live_estimate": false,
+     "name": "Team J",
+     "owner_name": "owner10",
+     "placeholder": null,
+     "provider_total": 0.0,
+     "started": false,
+     "team_id": "10"
+    }
+   ],
+   "status": "upcoming",
+   "teams": [
+    "1",
+    "10"
+   ],
+   "weeks": [
+    13
+   ]
+  },
+  {
+   "is_mine": false,
+   "key": "m1",
+   "kind": "regular",
+   "label": null,
+   "leg": 1,
+   "legs_total": 1,
+   "placeholders": [
+    null,
+    null
+   ],
+   "sides": [
+    {
+     "all_final": false,
+     "coverage": {
+      "projected": 9,
+      "starters": 9
+     },
+     "current_points": 0.0,
+     "expected_points": 83.22100899077259,
+     "legs": [
+      {
+       "all_final": false,
+       "lineup": true,
+       "points": 0.0,
+       "week": 13
+      }
+     ],
+     "lineup_pending": false,
+     "live_estimate": false,
+     "name": "Team B",
+     "owner_name": "owner2",
+     "placeholder": null,
+     "provider_total": 0.0,
+     "started": false,
+     "team_id": "2"
+    },
+    {
+     "all_final": false,
+     "coverage": {
+      "projected": 9,
+      "starters": 9
+     },
+     "current_points": 0.0,
+     "expected_points": 92.15664275399436,
+     "legs": [
+      {
+       "all_final": false,
+       "lineup": true,
+       "points": 0.0,
+       "week": 13
+      }
+     ],
+     "lineup_pending": false,
+     "live_estimate": false,
+     "name": "Team C",
+     "owner_name": "owner3",
+     "placeholder": null,
+     "provider_total": 0.0,
+     "started": false,
+     "team_id": "3"
+    }
+   ],
+   "status": "upcoming",
+   "teams": [
+    "2",
+    "3"
+   ],
+   "weeks": [
+    13
+   ]
+  },
+  {
+   "is_mine": false,
+   "key": "m2",
+   "kind": "regular",
+   "label": null,
+   "leg": 1,
+   "legs_total": 1,
+   "placeholders": [
+    null,
+    null
+   ],
+   "sides": [
+    {
+     "all_final": false,
+     "coverage": {
+      "projected": 9,
+      "starters": 9
+     },
+     "current_points": 0.0,
+     "expected_points": 94.36054269359724,
+     "legs": [
+      {
+       "all_final": false,
+       "lineup": true,
+       "points": 0.0,
+       "week": 13
+      }
+     ],
+     "lineup_pending": false,
+     "live_estimate": false,
+     "name": "Team D",
+     "owner_name": "owner4",
+     "placeholder": null,
+     "provider_total": 0.0,
+     "started": false,
+     "team_id": "4"
+    },
+    {
+     "all_final": false,
+     "coverage": {
+      "projected": 9,
+      "starters": 9
+     },
+     "current_points": 0.0,
+     "expected_points": 88.23993508634679,
+     "legs": [
+      {
+       "all_final": false,
+       "lineup": true,
+       "points": 0.0,
+       "week": 13
+      }
+     ],
+     "lineup_pending": false,
+     "live_estimate": false,
+     "name": "Team E",
+     "owner_name": "owner5",
+     "placeholder": null,
+     "provider_total": 0.0,
+     "started": false,
+     "team_id": "5"
+    }
+   ],
+   "status": "upcoming",
+   "teams": [
+    "4",
+    "5"
+   ],
+   "weeks": [
+    13
+   ]
+  },
+  {
+   "is_mine": false,
+   "key": "m3",
+   "kind": "regular",
+   "label": null,
+   "leg": 1,
+   "legs_total": 1,
+   "placeholders": [
+    null,
+    null
+   ],
+   "sides": [
+    {
+     "all_final": false,
+     "coverage": {
+      "projected": 9,
+      "starters": 9
+     },
+     "current_points": 0.0,
+     "expected_points": 88.11799938166496,
+     "legs": [
+      {
+       "all_final": false,
+       "lineup": true,
+       "points": 0.0,
+       "week": 13
+      }
+     ],
+     "lineup_pending": false,
+     "live_estimate": false,
+     "name": "Team F",
+     "owner_name": "owner6",
+     "placeholder": null,
+     "provider_total": 0.0,
+     "started": false,
+     "team_id": "6"
+    },
+    {
+     "all_final": false,
+     "coverage": {
+      "projected": 9,
+      "starters": 9
+     },
+     "current_points": 0.0,
+     "expected_points": 108.8480945706157,
+     "legs": [
+      {
+       "all_final": false,
+       "lineup": true,
+       "points": 0.0,
+       "week": 13
+      }
+     ],
+     "lineup_pending": false,
+     "live_estimate": false,
+     "name": "Team G",
+     "owner_name": "owner7",
+     "placeholder": null,
+     "provider_total": 0.0,
+     "started": false,
+     "team_id": "7"
+    }
+   ],
+   "status": "upcoming",
+   "teams": [
+    "6",
+    "7"
+   ],
+   "weeks": [
+    13
+   ]
+  },
+  {
+   "is_mine": false,
+   "key": "m4",
+   "kind": "regular",
+   "label": null,
+   "leg": 1,
+   "legs_total": 1,
+   "placeholders": [
+    null,
+    null
+   ],
+   "sides": [
+    {
+     "all_final": false,
+     "coverage": {
+      "projected": 9,
+      "starters": 9
+     },
+     "current_points": 0.0,
+     "expected_points": 123.0591085805627,
+     "legs": [
+      {
+       "all_final": false,
+       "lineup": true,
+       "points": 0.0,
+       "week": 13
+      }
+     ],
+     "lineup_pending": false,
+     "live_estimate": false,
+     "name": "Team H",
+     "owner_name": "owner8",
+     "placeholder": null,
+     "provider_total": 0.0,
+     "started": false,
+     "team_id": "8"
+    },
+    {
+     "all_final": false,
+     "coverage": {
+      "projected": 9,
+      "starters": 9
+     },
+     "current_points": 0.0,
+     "expected_points": 81.16336932483343,
+     "legs": [
+      {
+       "all_final": false,
+       "lineup": true,
+       "points": 0.0,
+       "week": 13
+      }
+     ],
+     "lineup_pending": false,
+     "live_estimate": false,
+     "name": "Team I",
+     "owner_name": "owner9",
+     "placeholder": null,
+     "provider_total": 0.0,
+     "started": false,
+     "team_id": "9"
+    }
+   ],
+   "status": "upcoming",
+   "teams": [
+    "8",
+    "9"
+   ],
+   "weeks": [
+    13
+   ]
+  },
+  {
+   "is_mine": false,
+   "key": "m6",
+   "kind": "regular",
+   "label": null,
+   "leg": 1,
+   "legs_total": 1,
+   "placeholders": [
+    null,
+    null
+   ],
+   "sides": [
+    {
+     "all_final": false,
+     "coverage": {
+      "projected": 9,
+      "starters": 9
+     },
+     "current_points": 0.0,
+     "expected_points": 117.92809662611346,
+     "legs": [
+      {
+       "all_final": false,
+       "lineup": true,
+       "points": 0.0,
+       "week": 13
+      }
+     ],
+     "lineup_pending": false,
+     "live_estimate": false,
+     "name": "Team K",
+     "owner_name": "owner11",
+     "placeholder": null,
+     "provider_total": 0.0,
+     "started": false,
+     "team_id": "11"
+    },
+    {
+     "all_final": false,
+     "coverage": {
+      "projected": 9,
+      "starters": 9
+     },
+     "current_points": 0.0,
+     "expected_points": 115.8272400116773,
+     "legs": [
+      {
+       "all_final": false,
+       "lineup": true,
+       "points": 0.0,
+       "week": 13
+      }
+     ],
+     "lineup_pending": false,
+     "live_estimate": false,
+     "name": "Team L",
+     "owner_name": "owner12",
+     "placeholder": null,
+     "provider_total": 0.0,
+     "started": false,
+     "team_id": "12"
+    }
+   ],
+   "status": "upcoming",
+   "teams": [
+    "11",
+    "12"
+   ],
+   "weeks": [
+    13
+   ]
+  }
+ ],
+ "my_matchup": "m5",
+ "refresh": {
+  "status": "ok"
+ },
+ "schedule": {
+  "error": null,
+  "error_at": null,
+  "fetched_at": "2026-12-03T23:00:00+00:00",
+  "freshness": "fresh",
+  "status": "published"
+ },
+ "week": 13
+}

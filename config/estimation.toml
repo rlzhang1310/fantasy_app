@@ -1,0 +1,172 @@
+# Estimation settings: every freshness, quote-quality, tail and fallback
+# assumption used by the pricing pipeline lives in this one file.
+# Bump `version` whenever a value changes; it is stored with every snapshot.
+
+version = "estimation-2026.12.05.2"  # .1: second venue (Polymarket); .2: third venue (ProphetX)
+
+[quotes]
+# A two-sided quote is "informative" when ask - bid is at or below this (dollars).
+max_informative_spread = 0.10
+# A live quote observed more than this many seconds before the snapshot time is stale.
+stale_after_seconds = 1800
+# A wide quote with no informative neighbours may fall back to the most recent
+# informative pregame observation of the same ticker if it is at most this old.
+fallback_max_age_seconds = 43200
+# A point whose coherent bounds are wider than this is "insufficient" and is not
+# used as a curve anchor unless something better is available.
+insufficient_bound_width = 0.50
+# Order-book imbalance and depth weighting are deliberately deferred.
+use_depth_weighting = false
+
+[ladder]
+# Weights used by the monotone (isotonic) fit: informative mids dominate.
+weight_informative = 4.0
+weight_interpolated = 1.0
+weight_recent_observation = 2.0
+weight_bounds_midpoint = 0.5
+
+[tails]
+# A tail assumption is "material" when halving/doubling a tail parameter moves
+# the mean by more than this fraction of the mean (or of 1 unit for small means).
+material_share = 0.10
+# Upper tails continue the last two anchors' log-linear decay; the implied
+# scale (in stat units) is clamped per stat kind.
+[tails.upper_scale]
+pass_yds = [15.0, 90.0]
+rush_yds = [6.0, 45.0]
+rec_yds = [6.0, 45.0]
+rr_yds = [8.0, 50.0]
+team_net_yds = [25.0, 120.0]
+team_points = [3.0, 15.0]
+fantasy_points = [3.0, 15.0]
+count = [0.25, 3.0]
+# Lower tails and single-anchor ladders use a fitted family:
+# normal for yardage (sd below, used only when fewer than two usable anchors),
+# Poisson for counts, historical score frequencies for team points.
+[tails.default_sd]
+pass_yds = 65.0
+rush_yds = 28.0
+rec_yds = 28.0
+rr_yds = 32.0
+team_net_yds = 80.0
+fantasy_points = 7.0
+
+[tails.max_value]
+# Summation caps for E[X] = sum_{k>=1} P(X >= k).
+pass_yds = 700
+rush_yds = 400
+rec_yds = 400
+rr_yds = 450
+team_net_yds = 900
+team_points = 90
+fantasy_points = 100
+count = 40
+
+[coverage]
+# Components that must come from markets for a projection to be "complete".
+# Anything else may use the documented historical fallback.
+[coverage.required]
+QB = ["pass_yds", "pass_td", "pass_int", "rush_yds"]
+RB = ["rush_yds", "rec_yds", "td"]
+WR = ["rec_yds", "td"]
+TE = ["rec_yds", "td"]
+K = ["fg_made"]
+"D/ST" = ["sacks", "points_allowed"]
+
+[fallback]
+# Player per-game historical rates are shrunk toward the position average with
+# this many pseudo-games.
+shrink_games = 4.0
+# Seasons of nflverse weekly data used for historical rates.
+seasons = [2025, 2026]
+# Seasons of final scores used for the team-points spacing/tail template.
+score_seasons = [2021, 2022, 2023, 2024, 2025, 2026]
+
+[kicker]
+# Kicker-specific distance mix and accuracy are shrunk toward league averages
+# with this many pseudo-kicks.
+shrink_kicks = 30.0
+# Two-point conversion success rate (not in nflverse team stats).
+two_point_success = 0.48
+
+[dst]
+# Share of a team's D/ST TD probability that is a *defensive* (not return) TD
+# is estimated historically; this is the prior if the data are missing.
+defensive_td_share_default = 0.62
+
+[snapshot]
+# Minutes before scheduled kickoff after which no new quotes are accepted.
+freeze_minutes_before_kickoff = 0
+
+[venues]
+# Second read-only venue for player props. Kalshi stays the base: a stat ladder exists only when Kalshi
+# lists that player's stat; Polymarket can then tighten a threshold or fill a missing one.
+polymarket_enabled = true
+# Depth tiebreaker for a persistent cross: contracts within this distance (dollars) of each competing
+# best price, normalised to contracts paying $1 on the matched outcome.
+depth_window = 0.01
+# A crossed threshold is re-fetched once on both venues before the tiebreaker runs.
+recheck_crosses = true
+
+# How a Polymarket settlement class relates to Kalshi's player props
+# (player_prop_fair_price_if_no_play). Verified against live rules on 2026-12-05.
+#   equivalent   same payoff in every state: both bid and ask are usable
+#   lower_bound  Polymarket Over/Yes never pays more than Kalshi's YES, so only its bid can raise
+#                Kalshi's lower bound; its ask is shown but never lowers the upper bound
+#   separate     not comparable: shown with the reason, never used
+[venues.polymarket_relation]
+# Resolves Under/No if the player is inactive or does not play (Kalshi: fair price).
+pm_player_prop_dnp_resolves_no = "lower_bound"
+# Also counts only rushing/receiving TDs (Kalshi KXNFLTD also counts return TDs).
+pm_rush_rec_td_dnp_resolves_no = "lower_bound"
+# Same no-play rule as Kalshi (fair price / void). Not seen live yet; kept for completeness.
+pm_player_prop_void_if_no_play = "equivalent"
+
+# Third read-only venue (ProphetX Affiliate Market Data API). Active only when PROPHETX_API_KEY is set
+# on the server and FANTASY_PROPHETX is not "0". Kalshi + Polymarket is the baseline; ProphetX can tighten
+# a threshold or add one inside a ladder Kalshi lists (docs/pricing.md, section 7).
+[venues.prophetx]
+enabled = true
+# Tournaments and sport events are cached on disk this long; quotes are fetched every refresh.
+discovery_ttl_seconds = 21600
+# What get_multiple_markets selection.quantity measures. Not stated in the API docs (2026-12-05):
+#   unknown    depth is never compared; a persistent conflict defers to a fresh baseline quote
+#   contracts  $1-payout contracts (the CFTC terms: notional and settlement value $1.00 per contract)
+#   stake_usd  taker stake in dollars; gross payout = stake / p
+# Change only after confirming against a production response or ProphetX support.
+quantity_unit = "unknown"
+
+# ProphetX sub_type -> settlement class. Source: ProphetX CFTC filing of 2026-08-04 (NFL Football Player
+# Statistic Contracts, Appendix A-1): void unless the player is active and takes >= 1 snap; overtime
+# counts; official NFL statistics; corrections within 48 h. Whole-number lines can push and are excluded
+# in code. TDs (receiver-credit language), kickers and operator fantasy points are not ingested.
+[venues.prophetx_settlement]
+player_total_passing_yards = "px_player_stat_void_without_snap"
+player_total_rushing_yards = "px_player_stat_void_without_snap"
+player_total_receiving_yards = "px_player_stat_void_without_snap"
+player_total_receptions = "px_player_stat_void_without_snap"
+
+# Relation of a ProphetX class to the ladder's Kalshi contracts (same meanings as polymarket_relation).
+[venues.prophetx_relation]
+px_player_stat_void_without_snap = "equivalent"
+
+# The relation above holds only against these Kalshi settlement classes (both conditional on playing:
+# Kalshi settles at the pre-game fair price if an active player appears in no live play). Any other
+# ladder treats the ProphetX quote as separate ("no-play rule mismatch"), for new thresholds too.
+[venues.prophetx_compatible_base]
+px_player_stat_void_without_snap = ["player_prop_fair_price_if_no_play"]
+
+
+[live]
+# Live scoring and the pace-based live projection (results/live.py, docs/leagues.md "Live scoring").
+version = "live-2026.12.06.1"
+# Shortest age before the shared NFL game-clock feed (ESPN public scoreboard) is fetched again.
+clock_ttl_seconds = 30
+# While a week has a game in progress, league scores are stale after this many seconds (page load refetches).
+league_live_ttl_seconds = 60
+# One provider response per league is shared by every viewer for this long.
+provider_cache_seconds = 30
+# The open scoreboard polls this often while a game is live.
+poll_seconds = 60
+# Overtime assumption for the pace-based estimate: no expected points beyond those already scored.
+overtime_remaining_fraction = 0.0

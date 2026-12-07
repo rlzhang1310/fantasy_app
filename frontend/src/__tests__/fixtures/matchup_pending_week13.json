@@ -1,0 +1,878 @@
+{
+ "bench": [],
+ "is_mine": true,
+ "league": {
+  "connection": "live",
+  "current_week": 12,
+  "imported_at": "2026-12-03T23:00:00+00:00",
+  "last_sync_at": "2026-12-03T23:00:00+00:00",
+  "last_sync_ok": true,
+  "league_id": "910000000000000200",
+  "league_key": "sleeper:910000000000000200:2026",
+  "name": "Twelve Team Test",
+  "provider": "sleeper",
+  "roster_slots": [
+   "QB",
+   "RB",
+   "RB",
+   "WR",
+   "WR",
+   "TE",
+   "FLEX",
+   "K",
+   "DEF",
+   "BN"
+  ],
+  "scoring_gaps": [],
+  "scoring_notes": [],
+  "season": 2026,
+  "season_weeks": [
+   12,
+   13,
+   14,
+   15,
+   16,
+   17
+  ],
+  "sync_message": "ok",
+  "teams": [
+   {
+    "name": "Team A",
+    "owner_name": "owner1",
+    "team_id": "1"
+   },
+   {
+    "name": "Team B",
+    "owner_name": "owner2",
+    "team_id": "2"
+   },
+   {
+    "name": "Team C",
+    "owner_name": "owner3",
+    "team_id": "3"
+   },
+   {
+    "name": "Team D",
+    "owner_name": "owner4",
+    "team_id": "4"
+   },
+   {
+    "name": "Team E",
+    "owner_name": "owner5",
+    "team_id": "5"
+   },
+   {
+    "name": "Team F",
+    "owner_name": "owner6",
+    "team_id": "6"
+   },
+   {
+    "name": "Team G",
+    "owner_name": "owner7",
+    "team_id": "7"
+   },
+   {
+    "name": "Team H",
+    "owner_name": "owner8",
+    "team_id": "8"
+   },
+   {
+    "name": "Team I",
+    "owner_name": "owner9",
+    "team_id": "9"
+   },
+   {
+    "name": "Team J",
+    "owner_name": "owner10",
+    "team_id": "10"
+   },
+   {
+    "name": "Team K",
+    "owner_name": "owner11",
+    "team_id": "11"
+   },
+   {
+    "name": "Team L",
+    "owner_name": "owner12",
+    "team_id": "12"
+   }
+  ],
+  "tiebreak": null,
+  "user_team_id": "1",
+  "weeks": [
+   12,
+   13
+  ]
+ },
+ "lineup_locked": false,
+ "lineup_updated_at": "2026-12-03T23:00:00+00:00",
+ "live": {
+  "active": false,
+  "clock_error": null,
+  "clock_fetched_at": null,
+  "estimate": "pace",
+  "now": "2026-12-03T23:00:00+00:00",
+  "poll_seconds": 60,
+  "scores_error": null,
+  "scores_error_at": null,
+  "scores_updated_at": "2026-12-03T23:00:00+00:00"
+ },
+ "matchup": {
+  "assumption": "Players are simulated independently. Real outcomes are correlated (a QB and his receivers score together; a D/ST suffers when its opponent's offense booms), so these ranges are narrower than reality and stacked lineups are more volatile than shown.",
+  "awaiting_scores": [],
+  "complete": false,
+  "coverage_gaps": [
+   "Matthew Stafford: no pregame forecast (no Kalshi markets for this player yet)",
+   "Christian McCaffrey: no pregame forecast (no Kalshi markets for this player yet)",
+   "Aaron Jones: no pregame forecast (no Kalshi markets for this player yet)",
+   "Keenan Allen: no pregame forecast (no Kalshi markets for this player yet)",
+   "Stefon Diggs: no pregame forecast (no Kalshi markets for this player yet)",
+   "Travis Kelce: no pregame forecast (no Kalshi markets for this player yet)",
+   "Jameson Williams: no pregame forecast (no Kalshi markets for this player yet)",
+   "Justin Tucker: no pregame forecast (no Kalshi markets for this player yet)",
+   "ARI D/ST: no pregame forecast (no Kalshi markets for this player yet)",
+   "Trevor Lawrence: no pregame forecast (no Kalshi markets for this player yet)",
+   "Kyren Williams: no pregame forecast (no Kalshi markets for this player yet)",
+   "Kenneth Walker III: no pregame forecast (no Kalshi markets for this player yet)",
+   "Simi Fehoko: no pregame forecast (no Kalshi markets for this player yet)",
+   "Tutu Atwell: no pregame forecast (no Kalshi markets for this player yet)",
+   "T.J. Hockenson: no pregame forecast (no Kalshi markets for this player yet)",
+   "Xavier Hutchinson: no pregame forecast (no Kalshi markets for this player yet)",
+   "Chase McLaughlin: no pregame forecast (no Kalshi markets for this player yet)",
+   "GB D/ST: no pregame forecast (no Kalshi markets for this player yet)"
+  ],
+  "incomplete": false,
+  "key": "56b0cd486a399d6e18fe762f",
+  "leg_index": 0,
+  "legs": [
+   13
+  ],
+  "live_estimate": false,
+  "mine": {
+   "adjustment": null,
+   "all_final": false,
+   "coverage": {
+    "projected": 0,
+    "starters": 9
+   },
+   "current_points": 0.0,
+   "expected_points": null,
+   "legs": [
+    {
+     "adjustment": null,
+     "all_final": false,
+     "coverage": {
+      "projected": 0,
+      "starters": 9
+     },
+     "expected": null,
+     "lineup": true,
+     "official": 0.0,
+     "points": 0.0,
+     "started": false,
+     "starters_remaining": 9,
+     "week": 13
+    }
+   ],
+   "lineup_pending": false,
+   "live_pace": [],
+   "live_using_pregame": [],
+   "name": "Team A",
+   "owner_name": "owner1",
+   "provider_total": 0.0,
+   "started": false,
+   "starters": [
+    {
+     "actual": null,
+     "actual_source": null,
+     "clock": null,
+     "contribution": "missing",
+     "forecast": null,
+     "fraction_remaining": null,
+     "game_id": "2026_13_KC_LA",
+     "gaps": [
+      "Matthew Stafford: no pregame forecast (no Kalshi markets for this player yet)"
+     ],
+     "kickoff_utc": "2026-12-04T01:15:00+00:00",
+     "leg": null,
+     "live_points": null,
+     "mapping": "name+team",
+     "name": "Matthew Stafford",
+     "nfl_team": "LA",
+     "notes": [
+      "pregame forecast unavailable"
+     ],
+     "opponent": "KC",
+     "percentile": null,
+     "position": "QB",
+     "projected_final": null,
+     "projection_basis": "missing",
+     "remaining": null,
+     "slot": "QB",
+     "slot_label": "QB",
+     "state": "upcoming",
+     "subject_id": "00-0026498"
+    },
+    {
+     "actual": null,
+     "actual_source": null,
+     "clock": null,
+     "contribution": "missing",
+     "forecast": null,
+     "fraction_remaining": null,
+     "game_id": "2026_13_SF_NYG",
+     "gaps": [
+      "Christian McCaffrey: no pregame forecast (no Kalshi markets for this player yet)"
+     ],
+     "kickoff_utc": "2026-12-06T18:00:00+00:00",
+     "leg": null,
+     "live_points": null,
+     "mapping": "name+team",
+     "name": "Christian McCaffrey",
+     "nfl_team": "SF",
+     "notes": [
+      "pregame forecast unavailable"
+     ],
+     "opponent": "NYG",
+     "percentile": null,
+     "position": "RB",
+     "projected_final": null,
+     "projection_basis": "missing",
+     "remaining": null,
+     "slot": "RB",
+     "slot_label": "RB",
+     "state": "upcoming",
+     "subject_id": "00-0033280"
+    },
+    {
+     "actual": null,
+     "actual_source": null,
+     "clock": null,
+     "contribution": "missing",
+     "forecast": null,
+     "fraction_remaining": null,
+     "game_id": "2026_13_CAR_MIN",
+     "gaps": [
+      "Aaron Jones: no pregame forecast (no Kalshi markets for this player yet)"
+     ],
+     "kickoff_utc": "2026-12-06T21:25:00+00:00",
+     "leg": null,
+     "live_points": null,
+     "mapping": "name+team",
+     "name": "Aaron Jones",
+     "nfl_team": "MIN",
+     "notes": [
+      "pregame forecast unavailable"
+     ],
+     "opponent": "CAR",
+     "percentile": null,
+     "position": "RB",
+     "projected_final": null,
+     "projection_basis": "missing",
+     "remaining": null,
+     "slot": "RB",
+     "slot_label": "RB",
+     "state": "upcoming",
+     "subject_id": "00-0033293"
+    },
+    {
+     "actual": null,
+     "actual_source": null,
+     "clock": null,
+     "contribution": "missing",
+     "forecast": null,
+     "fraction_remaining": null,
+     "game_id": "2026_13_SF_NYG",
+     "gaps": [
+      "Keenan Allen: no pregame forecast (no Kalshi markets for this player yet)"
+     ],
+     "kickoff_utc": "2026-12-06T18:00:00+00:00",
+     "leg": null,
+     "live_points": null,
+     "mapping": "name+team",
+     "name": "Keenan Allen",
+     "nfl_team": "SF",
+     "notes": [
+      "pregame forecast unavailable"
+     ],
+     "opponent": "NYG",
+     "percentile": null,
+     "position": "WR",
+     "projected_final": null,
+     "projection_basis": "missing",
+     "remaining": null,
+     "slot": "WR",
+     "slot_label": "WR",
+     "state": "upcoming",
+     "subject_id": "00-0030279"
+    },
+    {
+     "actual": null,
+     "actual_source": null,
+     "clock": null,
+     "contribution": "missing",
+     "forecast": null,
+     "fraction_remaining": null,
+     "game_id": "2026_13_WAS_TEN",
+     "gaps": [
+      "Stefon Diggs: no pregame forecast (no Kalshi markets for this player yet)"
+     ],
+     "kickoff_utc": "2026-12-06T18:00:00+00:00",
+     "leg": null,
+     "live_points": null,
+     "mapping": "name+team",
+     "name": "Stefon Diggs",
+     "nfl_team": "WAS",
+     "notes": [
+      "pregame forecast unavailable"
+     ],
+     "opponent": "TEN",
+     "percentile": null,
+     "position": "WR",
+     "projected_final": null,
+     "projection_basis": "missing",
+     "remaining": null,
+     "slot": "WR",
+     "slot_label": "WR",
+     "state": "upcoming",
+     "subject_id": "00-0031588"
+    },
+    {
+     "actual": null,
+     "actual_source": null,
+     "clock": null,
+     "contribution": "missing",
+     "forecast": null,
+     "fraction_remaining": null,
+     "game_id": "2026_13_KC_LA",
+     "gaps": [
+      "Travis Kelce: no pregame forecast (no Kalshi markets for this player yet)"
+     ],
+     "kickoff_utc": "2026-12-04T01:15:00+00:00",
+     "leg": null,
+     "live_points": null,
+     "mapping": "name+team",
+     "name": "Travis Kelce",
+     "nfl_team": "KC",
+     "notes": [
+      "pregame forecast unavailable"
+     ],
+     "opponent": "LA",
+     "percentile": null,
+     "position": "TE",
+     "projected_final": null,
+     "projection_basis": "missing",
+     "remaining": null,
+     "slot": "TE",
+     "slot_label": "TE",
+     "state": "upcoming",
+     "subject_id": "00-0030506"
+    },
+    {
+     "actual": null,
+     "actual_source": null,
+     "clock": null,
+     "contribution": "missing",
+     "forecast": null,
+     "fraction_remaining": null,
+     "game_id": "2026_13_DET_ATL",
+     "gaps": [
+      "Jameson Williams: no pregame forecast (no Kalshi markets for this player yet)"
+     ],
+     "kickoff_utc": "2026-12-06T18:00:00+00:00",
+     "leg": null,
+     "live_points": null,
+     "mapping": "name+team",
+     "name": "Jameson Williams",
+     "nfl_team": "DET",
+     "notes": [
+      "pregame forecast unavailable"
+     ],
+     "opponent": "ATL",
+     "percentile": null,
+     "position": "WR",
+     "projected_final": null,
+     "projection_basis": "missing",
+     "remaining": null,
+     "slot": "FLEX",
+     "slot_label": "FLEX",
+     "state": "upcoming",
+     "subject_id": "00-0037240"
+    },
+    {
+     "actual": null,
+     "actual_source": null,
+     "clock": null,
+     "contribution": "missing",
+     "forecast": null,
+     "fraction_remaining": null,
+     "game_id": "2026_13_PHI_ARI",
+     "gaps": [
+      "ARI D/ST: no pregame forecast (no Kalshi markets for this player yet)"
+     ],
+     "kickoff_utc": "2026-12-06T21:05:00+00:00",
+     "leg": null,
+     "live_points": null,
+     "mapping": "team defense",
+     "name": "ARI D/ST",
+     "nfl_team": "ARI",
+     "notes": [
+      "pregame forecast unavailable"
+     ],
+     "opponent": "PHI",
+     "percentile": null,
+     "position": "D/ST",
+     "projected_final": null,
+     "projection_basis": "missing",
+     "remaining": null,
+     "slot": "DEF",
+     "slot_label": "D/ST",
+     "state": "upcoming",
+     "subject_id": "DST_ARI"
+    },
+    {
+     "actual": null,
+     "actual_source": null,
+     "clock": null,
+     "contribution": "missing",
+     "forecast": null,
+     "fraction_remaining": null,
+     "game_id": "2026_13_KC_LA",
+     "gaps": [
+      "Justin Tucker: no pregame forecast (no Kalshi markets for this player yet)"
+     ],
+     "kickoff_utc": "2026-12-04T01:15:00+00:00",
+     "leg": null,
+     "live_points": null,
+     "mapping": "name+team",
+     "name": "Justin Tucker",
+     "nfl_team": "KC",
+     "notes": [
+      "pregame forecast unavailable"
+     ],
+     "opponent": "LA",
+     "percentile": null,
+     "position": "K",
+     "projected_final": null,
+     "projection_basis": "missing",
+     "remaining": null,
+     "slot": "K",
+     "slot_label": "K",
+     "state": "upcoming",
+     "subject_id": "00-0029597"
+    }
+   ],
+   "starters_remaining": 9,
+   "team_id": "1"
+  },
+  "opponent": {
+   "adjustment": null,
+   "all_final": false,
+   "coverage": {
+    "projected": 0,
+    "starters": 9
+   },
+   "current_points": 0.0,
+   "expected_points": null,
+   "legs": [
+    {
+     "adjustment": null,
+     "all_final": false,
+     "coverage": {
+      "projected": 0,
+      "starters": 9
+     },
+     "expected": null,
+     "lineup": true,
+     "official": 0.0,
+     "points": 0.0,
+     "started": false,
+     "starters_remaining": 9,
+     "week": 13
+    }
+   ],
+   "lineup_pending": false,
+   "live_pace": [],
+   "live_using_pregame": [],
+   "name": "Team J",
+   "owner_name": "owner10",
+   "provider_total": 0.0,
+   "started": false,
+   "starters": [
+    {
+     "actual": null,
+     "actual_source": null,
+     "clock": null,
+     "contribution": "missing",
+     "forecast": null,
+     "fraction_remaining": null,
+     "game_id": "2026_13_JAX_CHI",
+     "gaps": [
+      "Trevor Lawrence: no pregame forecast (no Kalshi markets for this player yet)"
+     ],
+     "kickoff_utc": "2026-12-06T18:00:00+00:00",
+     "leg": null,
+     "live_points": null,
+     "mapping": "name+team",
+     "name": "Trevor Lawrence",
+     "nfl_team": "JAX",
+     "notes": [
+      "pregame forecast unavailable"
+     ],
+     "opponent": "CHI",
+     "percentile": null,
+     "position": "QB",
+     "projected_final": null,
+     "projection_basis": "missing",
+     "remaining": null,
+     "slot": "QB",
+     "slot_label": "QB",
+     "state": "upcoming",
+     "subject_id": "00-0036971"
+    },
+    {
+     "actual": null,
+     "actual_source": null,
+     "clock": null,
+     "contribution": "missing",
+     "forecast": null,
+     "fraction_remaining": null,
+     "game_id": "2026_13_KC_LA",
+     "gaps": [
+      "Kyren Williams: no pregame forecast (no Kalshi markets for this player yet)"
+     ],
+     "kickoff_utc": "2026-12-04T01:15:00+00:00",
+     "leg": null,
+     "live_points": null,
+     "mapping": "name+team",
+     "name": "Kyren Williams",
+     "nfl_team": "LA",
+     "notes": [
+      "pregame forecast unavailable"
+     ],
+     "opponent": "KC",
+     "percentile": null,
+     "position": "RB",
+     "projected_final": null,
+     "projection_basis": "missing",
+     "remaining": null,
+     "slot": "RB",
+     "slot_label": "RB",
+     "state": "upcoming",
+     "subject_id": "00-0037840"
+    },
+    {
+     "actual": null,
+     "actual_source": null,
+     "clock": null,
+     "contribution": "missing",
+     "forecast": null,
+     "fraction_remaining": null,
+     "game_id": "2026_13_KC_LA",
+     "gaps": [
+      "Kenneth Walker III: no pregame forecast (no Kalshi markets for this player yet)"
+     ],
+     "kickoff_utc": "2026-12-04T01:15:00+00:00",
+     "leg": null,
+     "live_points": null,
+     "mapping": "name+team",
+     "name": "Kenneth Walker III",
+     "nfl_team": "KC",
+     "notes": [
+      "pregame forecast unavailable"
+     ],
+     "opponent": "LA",
+     "percentile": null,
+     "position": "RB",
+     "projected_final": null,
+     "projection_basis": "missing",
+     "remaining": null,
+     "slot": "RB",
+     "slot_label": "RB",
+     "state": "upcoming",
+     "subject_id": "00-0038134"
+    },
+    {
+     "actual": null,
+     "actual_source": null,
+     "clock": null,
+     "contribution": "missing",
+     "forecast": null,
+     "fraction_remaining": null,
+     "game_id": "2026_13_PHI_ARI",
+     "gaps": [
+      "Simi Fehoko: no pregame forecast (no Kalshi markets for this player yet)"
+     ],
+     "kickoff_utc": "2026-12-06T21:05:00+00:00",
+     "leg": null,
+     "live_points": null,
+     "mapping": "name+team",
+     "name": "Simi Fehoko",
+     "nfl_team": "ARI",
+     "notes": [
+      "pregame forecast unavailable"
+     ],
+     "opponent": "PHI",
+     "percentile": null,
+     "position": "WR",
+     "projected_final": null,
+     "projection_basis": "missing",
+     "remaining": null,
+     "slot": "WR",
+     "slot_label": "WR",
+     "state": "upcoming",
+     "subject_id": "00-0036646"
+    },
+    {
+     "actual": null,
+     "actual_source": null,
+     "clock": null,
+     "contribution": "missing",
+     "forecast": null,
+     "fraction_remaining": null,
+     "game_id": "2026_13_KC_LA",
+     "gaps": [
+      "Tutu Atwell: no pregame forecast (no Kalshi markets for this player yet)"
+     ],
+     "kickoff_utc": "2026-12-04T01:15:00+00:00",
+     "leg": null,
+     "live_points": null,
+     "mapping": "name+team",
+     "name": "Tutu Atwell",
+     "nfl_team": "LA",
+     "notes": [
+      "pregame forecast unavailable"
+     ],
+     "opponent": "KC",
+     "percentile": null,
+     "position": "WR",
+     "projected_final": null,
+     "projection_basis": "missing",
+     "remaining": null,
+     "slot": "WR",
+     "slot_label": "WR",
+     "state": "upcoming",
+     "subject_id": "00-0036849"
+    },
+    {
+     "actual": null,
+     "actual_source": null,
+     "clock": null,
+     "contribution": "missing",
+     "forecast": null,
+     "fraction_remaining": null,
+     "game_id": "2026_13_CAR_MIN",
+     "gaps": [
+      "T.J. Hockenson: no pregame forecast (no Kalshi markets for this player yet)"
+     ],
+     "kickoff_utc": "2026-12-06T21:25:00+00:00",
+     "leg": null,
+     "live_points": null,
+     "mapping": "name+team",
+     "name": "T.J. Hockenson",
+     "nfl_team": "MIN",
+     "notes": [
+      "pregame forecast unavailable"
+     ],
+     "opponent": "CAR",
+     "percentile": null,
+     "position": "TE",
+     "projected_final": null,
+     "projection_basis": "missing",
+     "remaining": null,
+     "slot": "TE",
+     "slot_label": "TE",
+     "state": "upcoming",
+     "subject_id": "00-0035229"
+    },
+    {
+     "actual": null,
+     "actual_source": null,
+     "clock": null,
+     "contribution": "missing",
+     "forecast": null,
+     "fraction_remaining": null,
+     "game_id": "2026_13_HOU_PIT",
+     "gaps": [
+      "Xavier Hutchinson: no pregame forecast (no Kalshi markets for this player yet)"
+     ],
+     "kickoff_utc": "2026-12-07T01:20:00+00:00",
+     "leg": null,
+     "live_points": null,
+     "mapping": "name+team",
+     "name": "Xavier Hutchinson",
+     "nfl_team": "HOU",
+     "notes": [
+      "pregame forecast unavailable"
+     ],
+     "opponent": "PIT",
+     "percentile": null,
+     "position": "WR",
+     "projected_final": null,
+     "projection_basis": "missing",
+     "remaining": null,
+     "slot": "FLEX",
+     "slot_label": "FLEX",
+     "state": "upcoming",
+     "subject_id": "00-0038618"
+    },
+    {
+     "actual": null,
+     "actual_source": null,
+     "clock": null,
+     "contribution": "missing",
+     "forecast": null,
+     "fraction_remaining": null,
+     "game_id": "2026_13_GB_NO",
+     "gaps": [
+      "GB D/ST: no pregame forecast (no Kalshi markets for this player yet)"
+     ],
+     "kickoff_utc": "2026-12-06T18:00:00+00:00",
+     "leg": null,
+     "live_points": null,
+     "mapping": "team defense",
+     "name": "GB D/ST",
+     "nfl_team": "GB",
+     "notes": [
+      "pregame forecast unavailable"
+     ],
+     "opponent": "NO",
+     "percentile": null,
+     "position": "D/ST",
+     "projected_final": null,
+     "projection_basis": "missing",
+     "remaining": null,
+     "slot": "DEF",
+     "slot_label": "D/ST",
+     "state": "upcoming",
+     "subject_id": "DST_GB"
+    },
+    {
+     "actual": null,
+     "actual_source": null,
+     "clock": null,
+     "contribution": "missing",
+     "forecast": null,
+     "fraction_remaining": null,
+     "game_id": "2026_13_LAC_TB",
+     "gaps": [
+      "Chase McLaughlin: no pregame forecast (no Kalshi markets for this player yet)"
+     ],
+     "kickoff_utc": "2026-12-06T18:00:00+00:00",
+     "leg": null,
+     "live_points": null,
+     "mapping": "name+team",
+     "name": "Chase McLaughlin",
+     "nfl_team": "TB",
+     "notes": [
+      "pregame forecast unavailable"
+     ],
+     "opponent": "LAC",
+     "percentile": null,
+     "position": "K",
+     "projected_final": null,
+     "projection_basis": "missing",
+     "remaining": null,
+     "slot": "K",
+     "slot_label": "K",
+     "state": "upcoming",
+     "subject_id": "00-0035358"
+    }
+   ],
+   "starters_remaining": 9,
+   "team_id": "10"
+  },
+  "precision": 2,
+  "probability_withheld": true,
+  "result": null,
+  "scoring_notes": [],
+  "simulation": {
+   "draws": 20000,
+   "margin": {
+    "collapsed": true,
+    "histogram": {
+     "bins": [
+      {
+       "p": 1.0,
+       "x0": 0.0,
+       "x1": 1.0
+      }
+     ],
+     "width": 1.0
+    },
+    "loss": null,
+    "mean": 0.0,
+    "median": 0.0,
+    "p05": 0.0,
+    "p10": 0.0,
+    "p90": 0.0,
+    "p95": 0.0,
+    "tie": null,
+    "win": null
+   },
+   "opponent": {
+    "collapsed": true,
+    "histogram": {
+     "bins": [
+      {
+       "p": 1.0,
+       "x0": -0.5,
+       "x1": 0.5
+      }
+     ],
+     "width": 1.0
+    },
+    "mean": 0.0,
+    "median": 0.0,
+    "p05": 0.0,
+    "p10": 0.0,
+    "p90": 0.0,
+    "p95": 0.0
+   },
+   "team": {
+    "collapsed": true,
+    "histogram": {
+     "bins": [
+      {
+       "p": 1.0,
+       "x0": -0.5,
+       "x1": 0.5
+      }
+     ],
+     "width": 1.0
+    },
+    "mean": 0.0,
+    "median": 0.0,
+    "p05": 0.0,
+    "p10": 0.0,
+    "p90": 0.0,
+    "p95": 0.0
+   }
+  },
+  "starters_remaining": 18,
+  "tiebreak": null,
+  "week": 13
+ },
+ "opponent_bench": [],
+ "opponent_placeholder": null,
+ "pairing": {
+  "key": "m5",
+  "kind": "regular",
+  "label": null,
+  "leg": 1,
+  "legs_total": 1,
+  "placeholders": [
+   null,
+   null
+  ],
+  "teams": [
+   "1",
+   "10"
+  ],
+  "weeks": [
+   13
+  ]
+ },
+ "team_id": "1",
+ "week": 13
+}

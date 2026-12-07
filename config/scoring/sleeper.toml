@@ -1,0 +1,59 @@
+# Sleeper default scoring.
+# Sleeper's help center lists the available categories but not their default
+# values; the defaults below come from the Sleeper default full-PPR table that
+# Kalshi publishes in the KXNFLFFPTS contract rules (which settle on Sleeper),
+# with reception points replaced by the user's reception choice.
+
+preset = "sleeper"
+label = "Sleeper"
+version = "sleeper-2026.12.04"
+verified_on = "2026-12-04"
+
+[[sources]]
+title = "Sleeper Support: What scoring options are available?"
+url = "https://support.sleeper.com/en/articles/3998131-what-scoring-options-are-available"
+[[sources]]
+title = "Sleeper Support: How are points allowed calculated? (2026-09-17)"
+url = "https://support.sleeper.com/en/articles/4126495-how-are-points-allowed-calculated"
+[[sources]]
+title = "Sleeper Support: How are yards allowed calculated? (2026-09-17)"
+url = "https://support.sleeper.com/en/articles/4126427-how-are-yards-allowed-calculated"
+[[sources]]
+title = "Kalshi KXNFLFFPTS contract rules (Sleeper default full-PPR table), read via API 2026-12-04"
+url = "https://api.elections.kalshi.com/trade-api/v2/events/KXNFLFFPTS-26DEC06CINCLE"
+
+[offense]
+pass_yds = 0.04
+pass_td = 4.0
+pass_int = -1.0
+rush_yds = 0.1
+rec_yds = 0.1
+td = 6.0
+two_pt = 2.0
+fumble_lost = -2.0
+
+[kicking]
+fg_made = [[0, 39, 3.0], [40, 49, 4.0], [50, 59, 5.0], [60, 99, 6.0]]
+fg_missed = -1.0
+pat_made = 1.0
+pat_missed = -1.0
+
+[dst]
+sack = 1.0
+interception = 2.0
+fumble_recovery = 2.0
+forced_fumble = 1.0
+td = 6.0
+safety = 2.0
+blocked_kick = 2.0
+points_allowed = [[0, 0, 10.0], [1, 6, 7.0], [7, 13, 4.0], [14, 20, 1.0], [21, 27, 0.0], [28, 34, -1.0], [35, 999, -4.0]]
+# FGs, all tries (even after a defensive TD), and all TDs scored against the
+# defense count; TDs scored by the opponent's defense do not.
+points_allowed_definition = "exclude_opponent_defensive_td"
+yards_allowed = []     # not part of Sleeper default scoring
+
+[assumptions]
+notes = [
+  "Special-teams forced fumbles and fumble recoveries (+1 each on Sleeper) are folded into the defensive forced-fumble and fumble-recovery rates; nflverse does not split them.",
+  "Opponent safeties are not charged as points allowed (Sleeper lists FGs, tries and TDs only).",
+]

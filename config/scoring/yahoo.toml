@@ -1,0 +1,44 @@
+# Yahoo default league scoring.
+
+preset = "yahoo"
+label = "Yahoo"
+version = "yahoo-2026.12.04"
+verified_on = "2026-12-04"
+
+[[sources]]
+title = "Yahoo Help: Default league settings in Fantasy Football (SLN6489)"
+url = "https://help.yahoo.com/kb/SLN6489.html"
+
+[offense]
+pass_yds = 0.04
+pass_td = 4.0
+pass_int = -1.0
+rush_yds = 0.1
+rec_yds = 0.1
+td = 6.0               # rushing, receiving, return and offensive fumble-return TDs
+two_pt = 2.0
+fumble_lost = -2.0
+
+[kicking]
+fg_made = [[0, 39, 3.0], [40, 49, 4.0], [50, 99, 5.0]]
+fg_missed = 0.0        # no miss penalty in Yahoo defaults
+pat_made = 1.0
+pat_missed = 0.0
+
+[dst]
+sack = 1.0
+interception = 2.0
+fumble_recovery = 2.0
+forced_fumble = 0.0
+td = 6.0
+safety = 2.0
+blocked_kick = 2.0
+points_allowed = [[0, 0, 10.0], [1, 6, 7.0], [7, 13, 4.0], [14, 20, 1.0], [21, 27, 0.0], [28, 34, -1.0], [35, 999, -4.0]]
+points_allowed_definition = "exclude_opponent_defensive_td"
+yards_allowed = []
+
+[assumptions]
+notes = [
+  "Yahoo's default-settings page does not define which opponent points count as points allowed; we assume opponent defensive TDs are excluded and tries count, matching ESPN and Sleeper. Switch points_allowed_definition to \"scoreboard\" to charge every opponent point.",
+  "Yahoo's default reception value is 0.5; the reception control overrides it.",
+]
